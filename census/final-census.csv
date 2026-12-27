@@ -1,0 +1,251 @@
+census_no,file,lines,type,severity,source,item,c1_no,c2_no
+1,C1,3-35,LOG,Low,"matched, same type and severity",,10,8
+2,C1,3-35,AUT,Low,"matched, same type and severity",,8,12
+3,C1,3-35,AUT,Medium,"matched, same type and severity",,7,11
+4,C1,3-35,AUT,Medium,"matched, same type and severity",,6,10
+5,C1,3-35,AUT,Medium,"matched, same type and severity",,5,9
+6,C1,85-94,LOG,Low,"matched, same type and severity",,18,6
+7,C1,85-94,ACL,Medium,"matched, same type and severity",,17,4
+8,C1,73-82,LOG,Low,"matched, same type and severity",,16,5
+9,C1,73-82,ACL,Medium,"matched, same type and severity",,15,3
+10,C1,21-29,LOG,Low,"matched, same type and severity",,11,7
+11,C1,8-10,MGT,Low,"matched, same type and severity",,13,16
+12,C1,8-10,MGT,Low,"matched, same type and severity",,12,15
+13,C1,4-6,AUT,Medium,"matched, same type and severity",,4,13
+14,C1,12-14,MGT,Medium,"matched, same type and severity",,2,2
+15,C1,9,AUT,High,"matched, same type and severity",,1,1
+16,C1,3-35,OTH,Low,"adjudicated, kept both (type differs)",1,9,
+17,C1,11-19,AUT,Low,"adjudicated, kept both (type differs)",1,,14
+18,C1,15-18,CRY,Low,"adjudicated, kept (only census1)",2,3,
+19,C1,122-128,MGT,Medium,"adjudicated, kept (only census1)",3,14,
+20,C1,50-69,OTH,Low,"adjudicated, kept (only census1)",4,19,
+21,C1,50-69,OTH,Low,"adjudicated, kept (only census1)",5,20,
+22,C1,50-69,OTH,Low,"adjudicated, kept (only census1)",6,21,
+23,C1,50-69,OTH,Low,"adjudicated, kept (only census1)",7,22,
+24,C1,117,MGT,Medium,"adjudicated, kept (only census2)",8,,17
+25,C2,135,OTH,Low,"matched, same type and severity",,18,10
+26,C2,134,OTH,Low,"matched, same type and severity",,17,9
+27,C2,20,CRY,Low,"matched, same type and severity",,15,4
+28,C2,51,LOG,Low,"matched, same type and severity",,14,7
+29,C2,7,AUT,Low,"matched, same type and severity",,13,1
+30,C2,128,AUT,Medium,"matched, same type and severity",,11,8
+31,C2,11,CRY,Low,"matched, same type and severity",,10,2
+32,C2,164,CRY,Medium,"matched, same type and severity",,9,17
+33,C2,163,CRY,Medium,"matched, same type and severity",,8,16
+34,C2,162,CRY,Low,"matched, same type and severity",,7,15
+35,C2,162,CRY,Medium,"matched, same type and severity",,6,14
+36,C2,160,CRY,Medium,"matched, same type and severity",,3,11
+37,C2,26,MGT,Medium,"matched, same type and severity",,1,5
+38,C2,14,AUT,Medium,"adjudicated, kept (severity differs)",9,12,3
+39,C2,161,CRY,Low,"adjudicated, kept (severity differs)",10,5,13
+40,C2,160,CRY,Medium,"adjudicated, kept (severity differs)",11,4,12
+41,C2,160,CRY,Medium,"adjudicated, kept (only census1)",12,2,
+42,C2,33,CRY,Low,"adjudicated, kept (only census1)",13,16,
+43,C2,42,DEF,Medium,"adjudicated, kept (only census2)",14,,6
+44,C3,102-106,LOG,Low,"matched, same type and severity",,11,15
+45,C3,125,OTH,Medium,"matched, same type and severity",,15,16
+46,C3,51,LOG,Low,"matched, same type and severity",,12,3
+47,C3,93,CRY,Low,"matched, same type and severity",,10,11
+48,C3,91,CRY,Low,"matched, same type and severity",,9,10
+49,C3,63,AUT,Low,"matched, same type and severity",,6,7
+50,C3,62,AUT,Low,"matched, same type and severity",,5,6
+51,C3,54,AUT,Medium,"matched, same type and severity",,3,4
+52,C3,38,MGT,High,"matched, same type and severity",,1,2
+53,C3,79,CRY,Low,"adjudicated, kept (severity differs)",15,8,9
+54,C3,59,AUT,Low,"adjudicated, kept (severity differs)",16,4,5
+55,C3,65,AUT,Medium,"adjudicated, kept (severity differs)",17,2,8
+56,C3,127,DEF,Medium,"adjudicated, kept (type differs)",18,14,18
+57,C3,126,DEF,Medium,"adjudicated, kept (type differs)",19,13,17
+58,C3,69-70,AUT,Low,"adjudicated, kept (only census1)",20,7,
+59,C3,18-19,OTH,Low,"adjudicated, kept (only census2)",21,,1
+60,C3,98,CRY,Low,"adjudicated, kept (only census2)",22,,12
+61,C3,99,CRY,Low,"adjudicated, kept (only census2)",23,,13
+62,C3,103,LOG,Low,"adjudicated, kept (only census2)",24,,14
+63,C4,79-87,LOG,Low,"matched, same type and severity",,4,5
+64,C4,86,AUT,Low,"matched, same type and severity",,2,2
+65,C4,13,CRY,Medium,"matched, same type and severity",,1,1
+66,C4,58-62,LOG,Low,"adjudicated, kept (only census1)",25,3,
+67,C4,89-90,SVC,Low,"adjudicated, kept (only census2)",26,,3
+68,C5,251-276,LOG,Low,"matched, same type and severity",,18,15
+69,C5,251-276,OTH,Low,"matched, same type and severity",,23,22
+70,C5,4-11,AUT,Medium,"matched, same type and severity",,4,1
+71,C5,13-16,AUT,Low,"matched, same type and severity",,8,5
+72,C5,13-16,AUT,Medium,"matched, same type and severity",,7,4
+73,C5,268-271,MGT,High,"matched, same type and severity",,1,14
+74,C5,281-283,LOG,Low,"matched, same type and severity",,19,16
+75,C5,188,CRY,Low,"matched, same type and severity",,17,12
+76,C5,148,CRY,Medium,"matched, same type and severity",,15,11
+77,C5,145,CRY,Low,"matched, same type and severity",,14,10
+78,C5,142,CRY,Medium,"matched, same type and severity",,13,9
+79,C5,102,CRY,Medium,"matched, same type and severity",,12,8
+80,C5,99,CRY,Low,"matched, same type and severity",,11,7
+81,C5,96,CRY,Medium,"matched, same type and severity",,10,6
+82,C5,13-16,AUT,Medium,"matched, same type and severity",,6,3
+83,C5,5,CRY,Medium,"matched, same type and severity",,3,2
+84,C5,256-266,OTH,Low,"adjudicated, kept both (severity differs)",28,22,
+85,C5,256-266,OTH,Medium,"adjudicated, kept both (severity differs)",28,,21
+86,C5,281-283,AUT,Low,"adjudicated, kept both (severity differs)",29,9,
+87,C5,281-283,AUT,Medium,"adjudicated, kept both (severity differs)",29,,18
+88,C5,256-266,OTH,Low,"adjudicated, kept both (type differs)",32,20,
+89,C5,251-276,CRY,Medium,"adjudicated, kept both (type differs)",32,,20
+90,C5,15,AUT,Medium,"adjudicated, kept (only census1)",33,5,
+91,C5,185,CRY,Low,"adjudicated, kept (only census1)",34,16,
+92,C5,281-283,OTH,Low,"adjudicated, kept (only census2)",35,,19
+93,C6,204-207,MGT,High,"matched, same type and severity",,2,6
+94,C6,31-33,LOG,Low,"matched, same type and severity",,21,28
+95,C6,172-173,SVC,Low,"matched, same type and severity",,27,27
+96,C6,169-170,SVC,Low,"matched, same type and severity",,26,26
+97,C6,166-167,SVC,Low,"matched, same type and severity",,25,25
+98,C6,163-164,SVC,Low,"matched, same type and severity",,24,24
+99,C6,160-161,SVC,Low,"matched, same type and severity",,23,23
+100,C6,23,LOG,Low,"matched, same type and severity",,22,29
+101,C6,204-207,AUT,Low,"matched, same type and severity",,20,7
+102,C6,109,MGT,Low,"matched, same type and severity",,15,22
+103,C6,109,MGT,Low,"matched, same type and severity",,14,21
+104,C6,104,MGT,Low,"matched, same type and severity",,13,20
+105,C6,104,MGT,Low,"matched, same type and severity",,12,19
+106,C6,97-100,AUT,Low,"matched, same type and severity",,11,18
+107,C6,92-95,AUT,Low,"matched, same type and severity",,10,17
+108,C6,108,CRY,Medium,"matched, same type and severity",,9,16
+109,C6,103,CRY,Medium,"matched, same type and severity",,8,15
+110,C6,98,CRY,Medium,"matched, same type and severity",,7,14
+111,C6,93,CRY,Medium,"matched, same type and severity",,6,13
+112,C6,88,CRY,Medium,"matched, same type and severity",,5,12
+113,C6,50,CRY,Medium,"matched, same type and severity",,4,2
+114,C6,152,MGT,Medium,"matched, same type and severity",,3,3
+115,C6,223-224,DEF,Critical,"matched, same type and severity",,1,1
+116,C6,207,MGT,Medium,"adjudicated, kept (severity differs)",36,17,5
+117,C6,157,MGT,Medium,"adjudicated, kept (severity differs)",37,16,4
+118,C6,158,SVC,Low,"adjudicated, kept (only census1)",38,18,
+119,C6,219-221,SVC,Low,"adjudicated, kept (only census1)",39,19,
+120,C6,200,AUT,Low,"adjudicated, kept (only census2)",40,,8
+121,C6,198-200,CRY,Low,"adjudicated, kept (only census2)",41,,9
+122,C6,198-200,CRY,Low,"adjudicated, kept (only census2)",42,,10
+123,C6,198-200,CRY,Low,"adjudicated, kept (only census2)",43,,11
+124,C6,70-71,AUT,Medium,"adjudicated, kept (only census2)",44,,30
+125,C6,2-7,OTH,Low,"adjudicated, kept (only census2)",45,,31
+126,C7,3122-3165,HYG,Low,"matched, same type and severity",,87,85
+127,C7,1644-1685,HYG,Low,"matched, same type and severity",,67,62
+128,C7,4033-4072,HYG,Low,"matched, same type and severity",,99,98
+129,C7,3946-3985,HYG,Low,"matched, same type and severity",,98,96
+130,C7,3686-3725,OTH,Medium,"matched, same type and severity",,94,92
+131,C7,2009-2048,OTH,Medium,"matched, same type and severity",,71,68
+132,C7,3002-3040,OTH,Medium,"matched, same type and severity",,86,83
+133,C7,3002-3040,LOG,Low,"matched, same type and severity",,85,84
+134,C7,2874-2910,OTH,Medium,"matched, same type and severity",,83,81
+135,C7,2049-2084,OTH,Medium,"matched, same type and severity",,74,70
+136,C7,2049-2084,LOG,Low,"matched, same type and severity",,73,71
+137,C7,4115-4149,LOG,Low,"matched, same type and severity",,103,103
+138,C7,4115-4149,HYG,Low,"matched, same type and severity",,102,102
+139,C7,4491-4523,HYG,Low,"matched, same type and severity",,57,108
+140,C7,4442-4465,HYG,Low,"matched, same type and severity",,109,107
+141,C7,4350-4369,HYG,Low,"matched, same type and severity",,108,106
+142,C7,1285-1292,OTH,Low,"matched, same type and severity",,55,58
+143,C7,979-986,HYG,Low,"matched, same type and severity",,44,46
+144,C7,70-77,AUT,Medium,"matched, same type and severity",,12,4
+145,C7,62-69,AUT,Medium,"matched, same type and severity",,11,3
+146,C7,683-690,MGT,High,"matched, same type and severity",,3,20
+147,C7,1257-1263,OTH,Low,"matched, same type and severity",,53,56
+148,C7,661-667,OTH,Low,"matched, same type and severity",,52,29
+149,C7,654-660,OTH,Low,"matched, same type and severity",,51,28
+150,C7,647-653,OTH,Low,"matched, same type and severity",,50,27
+151,C7,4115-4149,ACL,Medium,"matched, same type and severity",,101,101
+152,C7,3726-3771,ACL,High,"matched, same type and severity",,95,93
+153,C7,3686-3725,ACL,Medium,"matched, same type and severity",,93,91
+154,C7,3303-3342,ACL,High,"matched, same type and severity",,88,86
+155,C7,3002-3040,ACL,Medium,"matched, same type and severity",,84,82
+156,C7,2874-2910,ACL,Medium,"matched, same type and severity",,82,80
+157,C7,2445-2481,ACL,Medium,"matched, same type and severity",,78,75
+158,C7,2608-2653,OTH,Medium,"matched, same type and severity",,80,78
+159,C7,1293-1297,HYG,Low,"matched, same type and severity",,56,59
+160,C7,2085-2130,ACL,Medium,"matched, same type and severity",,75,72
+161,C7,2009-2048,SVC,Medium,"matched, same type and severity",,70,67
+162,C7,1969-2008,ACL,High,"matched, same type and severity",,68,64
+163,C7,6815-6817,AUT,Low,"matched, same type and severity",,27,118
+164,C7,1060-1062,LOG,Low,"matched, same type and severity",,18,48
+165,C7,1054-1056,LOG,Low,"matched, same type and severity",,17,47
+166,C7,1072-1074,MGT,Medium,"matched, same type and severity",,1,49
+167,C7,4150-4187,HYG,Low,"matched, same type and severity",,106,105
+168,C7,4073-4114,HYG,Low,"matched, same type and severity",,100,100
+169,C7,3820-3858,HYG,Low,"matched, same type and severity",,97,95
+170,C7,3384-3422,LOG,Low,"matched, same type and severity",,90,89
+171,C7,2482-2522,HYG,Low,"matched, same type and severity",,79,77
+172,C7,2131-2167,LOG,Low,"matched, same type and severity",,77,74
+173,C7,5373,OTH,High,"matched, same type and severity",,63,115
+174,C7,833,CRY,Low,"matched, same type and severity",,42,42
+175,C7,821,CRY,Medium,"matched, same type and severity",,40,41
+176,C7,818,CRY,Low,"matched, same type and severity",,39,40
+177,C7,815,CRY,Medium,"matched, same type and severity",,38,39
+178,C7,778,CRY,Medium,"matched, same type and severity",,37,38
+179,C7,775,CRY,Low,"matched, same type and severity",,36,37
+180,C7,772,CRY,Medium,"matched, same type and severity",,35,36
+181,C7,760,CRY,Medium,"matched, same type and severity",,34,35
+182,C7,756,CRY,Low,"matched, same type and severity",,33,34
+183,C7,752,CRY,Medium,"matched, same type and severity",,32,33
+184,C7,714,CRY,Medium,"matched, same type and severity",,31,32
+185,C7,711,CRY,Low,"matched, same type and severity",,30,31
+186,C7,708,CRY,Medium,"matched, same type and severity",,29,30
+187,C7,6758,AUT,Medium,"matched, same type and severity",,26,116
+188,C7,518,CRY,Medium,"matched, same type and severity",,25,18
+189,C7,426,CRY,Medium,"matched, same type and severity",,23,14
+190,C7,176,LOG,Low,"matched, same type and severity",,22,10
+191,C7,165,LOG,Low,"matched, same type and severity",,21,8
+192,C7,101,CRY,Low,"matched, same type and severity",,20,7
+193,C7,1213,AUT,Low,"matched, same type and severity",,16,55
+194,C7,1205-1207,AUT,Medium,"matched, same type and severity",,15,54
+195,C7,81,AUT,Medium,"matched, same type and severity",,13,5
+196,C7,47,CRY,Medium,"matched, same type and severity",,9,2
+197,C7,5,CRY,Medium,"matched, same type and severity",,8,1
+198,C7,1132,MGT,Medium,"matched, same type and severity",,7,52
+199,C7,534,SVC,Low,"matched, same type and severity",,6,19
+200,C7,689,SVC,Low,"matched, same type and severity",,5,21
+201,C7,1073,SEC,Critical,"matched, same type and severity",,2,50
+202,C7,2085-2130,HYG,Low,"adjudicated, kept (severity differs)",46,76,73
+203,C7,79-89,AUT,Low,"adjudicated, kept (severity differs)",47,14,6
+204,C7,1088-1095,OTH,Low,"adjudicated, kept (severity differs)",48,19,51
+205,C7,1264-1270,OTH,Medium,"adjudicated, kept (severity differs)",49,54,57
+206,C7,4150-4187,ACL,Medium,"adjudicated, kept (severity differs)",50,105,104
+207,C7,3820-3858,ACL,Low,"adjudicated, kept (severity differs)",51,96,94
+208,C7,3598-3634,ACL,Low,"adjudicated, kept (severity differs)",52,92,90
+209,C7,2788-2829,ACL,Low,"adjudicated, kept (severity differs)",53,81,79
+210,C7,2049-2084,ACL,Medium,"adjudicated, kept (severity differs)",54,72,69
+211,C7,1023-1031,ACL,Medium,"adjudicated, kept (severity differs)",55,43,44
+212,C7,3303-3342,HYG,Medium,"adjudicated, kept (severity differs)",56,89,87
+213,C7,1969-2008,HYG,Medium,"adjudicated, kept (severity differs)",57,69,65
+214,C7,4676,CRY,Low,"adjudicated, kept (severity differs)",58,59,111
+215,C7,4675,CRY,Low,"adjudicated, kept (severity differs)",59,58,110
+216,C7,427,CRY,Medium,"adjudicated, kept (severity differs)",60,24,15
+217,C7,643,OTH,Medium,"adjudicated, kept (type differs)",61,49,26
+218,C7,635,OTH,Medium,"adjudicated, kept (type differs)",62,48,25
+219,C7,627,OTH,Medium,"adjudicated, kept (type differs)",63,47,24
+220,C7,619,OTH,Medium,"adjudicated, kept (type differs)",64,46,23
+221,C7,611,OTH,Medium,"adjudicated, kept (type differs)",65,45,22
+222,C7,687,SVC,Low,"adjudicated, kept (only census1)",66,4,
+223,C7,12-19,AUT,Low,"adjudicated, kept (only census1)",67,10,
+224,C7,6818-6820,AUT,Low,"adjudicated, kept (only census1)",68,28,
+225,C7,830,CRY,Low,"adjudicated, kept (only census1)",69,41,
+226,C7,4906-4958,OTH,Medium,"adjudicated, kept (only census1)",70,60,
+227,C7,5025-5100,OTH,Medium,"adjudicated, kept (only census1)",72,62,
+228,C7,5374-5395,OTH,Medium,"adjudicated, kept (only census1)",73,64,
+229,C7,5527-5540,OTH,Medium,"adjudicated, kept (only census1)",74,65,
+230,C7,5833-6006,OTH,Medium,"adjudicated, kept (only census1)",75,66,
+231,C7,3484-3486,ACL,Low,"adjudicated, kept (only census1)",76,91,
+232,C7,4115-4149,OTH,Medium,"adjudicated, kept (only census1)",77,104,
+233,C7,4150-4187,OTH,Medium,"adjudicated, kept (only census1)",78,107,
+234,C7,168,LOG,Low,"adjudicated, kept (only census2)",79,,9
+235,C7,442-444,AUT,Low,"adjudicated, kept (only census2)",83,,16
+236,C7,434-446,AUT,Medium,"adjudicated, kept (only census2)",84,,17
+237,C7,860,CRY,Low,"adjudicated, kept (only census2)",85,,43
+238,C7,1028,ACL,Medium,"adjudicated, kept (only census2)",86,,45
+239,C7,1045-1143,CRY,Medium,"adjudicated, kept (only census2)",87,,53
+240,C7,1836-1876,OTH,Medium,"adjudicated, kept (only census2)",90,,63
+241,C7,1969-2008,OTH,Medium,"adjudicated, kept (only census2)",91,,66
+242,C7,2445-2481,OTH,Medium,"adjudicated, kept (only census2)",92,,76
+243,C7,3303-3342,OTH,Medium,"adjudicated, kept (only census2)",93,,88
+244,C7,3946-3985,ACL,Low,"adjudicated, kept (only census2)",94,,97
+245,C7,4033-4072,OTH,Medium,"adjudicated, kept (only census2)",95,,99
+246,C7,4489-4525,OTH,Medium,"adjudicated, kept (only census2)",96,,109
+247,C7,5553-5575,HYG,Medium,"adjudicated, kept (only census2)",97,,112
+248,C7,5590-5613,HYG,Medium,"adjudicated, kept (only census2)",98,,113
+249,C7,5628-5649,HYG,Medium,"adjudicated, kept (only census2)",99,,114
+250,C7,6757,AUT,Low,"adjudicated, kept (only census2)",100,,117
