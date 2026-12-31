@@ -1,6 +1,6 @@
 # Prompts of the improvement switches
 
-Each function below builds the text sent for one improvement switch (self-verification, the Medium-severity check, the re-quote request, the second look and the checklist pass). The code is reproduced without its comments.
+Each function below builds the text sent for one improvement switch (self-verification, the Medium-severity check, the re-quote request, the second look and the checklist pass) or, last, the line that free-text isolation (ON+I) adds. The code is reproduced without its comments.
 
 ## verify_prompt
 
@@ -49,4 +49,16 @@ def requote_prompt(section_prompt: str, findings: List[Dict]) -> str:
 def checklist_suffix(cls: str, rules: List[str]) -> str:
     listed = '\n'.join((f'- {str(r)[:160]}' for r in rules[:CHECKLIST_LIST])) or '- (none)'
     return '\n\nCHECKLIST QUESTION. A review of this section already reported these findings (by rule):\n' + listed + '\n\nCheck the configuration section again for ONE class of security defect only:\n' + cls + '\n\nReport every instance of this class in the section that is NOT in the list above. A missing setting counts when it would normally be configured in this section and its absence weakens security. Do not repeat or rephrase a listed finding. For each finding, quote in Evidence the exact configuration line(s) it is about. Use the same JSON format and fields. If there is none, answer with "Findings": [].'
+```
+
+## isolation_note
+
+With free-text isolation on, this line is placed in each section prompt immediately before "Configuration Section:". `prefix` is `OBJECT`, lengthened to `NOBJECT` (and so on) if the configuration already holds a name of the form `OBJECT-NNN`.
+
+```python
+def note(self) -> str:
+    return (f"Labels in this configuration: [text N] stands for a free-text note (a comment, description or "
+            f"similar) whose wording is withheld, and {self.prefix}-NNN stands for an object name. Treat each "
+            f"label as an ordinary value: judge the settings around it, quote it as it appears, and do not "
+            f"report a label itself as an issue.\n\n")
 ```

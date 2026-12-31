@@ -11,12 +11,12 @@ earlier study in the same journal (Computer Networks 292 (2027) 112922, doi:10.1
 | `census/final-census.csv` | The 250 census defects: configuration, lines, type, severity and how each was settled | Section 3.2, Table 3 |
 | `census/adjudication-items.csv`, `adjudication-outcomes.csv` | The 102 differences between the two annotators and how each was resolved | Section 3.2 |
 | `census/completeness-links.csv` | The engineer's 103 problems and the 12 seeded weaknesses, each linked to census defects by both annotators | Section 3.2 |
-| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included | Sections 3.4, 3.6 |
-| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it | Sections 3.4 to 3.6, 4.8 |
-| `verdicts/census-matching-*.csv` | Each finding matched to census defects by the two annotators, and the engineer's category for a finding matched to none | Sections 3.5, 4.3 to 4.5, 4.8 |
+| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included | Sections 3.4, 3.6, 4.9 |
+| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it | Sections 3.4 to 3.6, 4.3 to 4.9 |
+| `verdicts/census-matching-*.csv` | Each finding matched to census defects by the two annotators, and the engineer's category for a finding matched to none | Sections 3.5, 4.3 to 4.9 |
 | `verdicts/control-mapping-*.csv` | The NIST SP 800-53 mapping verdicts: the 241 re-judged findings, the comparison arms, and the 300 new findings | Section 4.1 |
 | `verdicts/stig-*.csv` | The STIG rule chosen by ST0, ST1 and ST2 for each census defect and finding, and the annotators' verdicts | Section 4.2 |
-| `prompts/` | The prompts sent to the models: audit, improvement switches, control mapping and STIG mapping | Sections 3.1, 3.6 |
+| `prompts/` | The prompts sent to the models: audit, improvement switches and free-text isolation, control mapping and STIG mapping | Sections 3.1, 3.6 |
 | `LICENSE`, `MANIFEST.sha256` | Licence, and the SHA-256 of every file | |
 
 ## Reading the files
@@ -64,6 +64,7 @@ Data availability statement sets out.
 
 - **v1.0**: first release.
 - **v1.1**: adds the isolation check, 21 audits of C1 to C7 in ON+I with their findings and census matching.
+- **v1.2**: adds the prompt line that free-text isolation sends, and corrects the paper sections named above.
 
 ## Licence
 
