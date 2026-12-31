@@ -11,9 +11,9 @@ earlier study in the same journal (Computer Networks 292 (2027) 112922, doi:10.1
 | `census/final-census.csv` | The 250 census defects: configuration, lines, type, severity and how each was settled | Section 3.2, Table 3 |
 | `census/adjudication-items.csv`, `adjudication-outcomes.csv` | The 102 differences between the two annotators and how each was resolved | Section 3.2 |
 | `census/completeness-links.csv` | The engineer's 103 problems and the 12 seeded weaknesses, each linked to census defects by both annotators | Section 3.2 |
-| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84) and IC2 (63): model, arm, configuration, status, number of findings and whether it was included | Sections 3.4, 3.6 |
-| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it | Sections 3.4 to 3.6 |
-| `verdicts/census-matching-*.csv` | Each finding matched to census defects by the two annotators, and the engineer's category for a finding matched to none | Sections 3.5, 4.3 to 4.5 |
+| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included | Sections 3.4, 3.6 |
+| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it | Sections 3.4 to 3.6, 4.8 |
+| `verdicts/census-matching-*.csv` | Each finding matched to census defects by the two annotators, and the engineer's category for a finding matched to none | Sections 3.5, 4.3 to 4.5, 4.8 |
 | `verdicts/control-mapping-*.csv` | The NIST SP 800-53 mapping verdicts: the 241 re-judged findings, the comparison arms, and the 300 new findings | Section 4.1 |
 | `verdicts/stig-*.csv` | The STIG rule chosen by ST0, ST1 and ST2 for each census defect and finding, and the annotators' verdicts | Section 4.2 |
 | `prompts/` | The prompts sent to the models: audit, improvement switches, control mapping and STIG mapping | Sections 3.1, 3.6 |
@@ -24,8 +24,10 @@ earlier study in the same journal (Computer Networks 292 (2027) 112922, doi:10.1
 - **Judges.** `census1` and `census2` are Annotator 1 and Annotator 2; `engineer` is the independent engineer.
   `annotator1` and `annotator2` are the same two people in the earlier study.
 - **Configurations.** C1 to C7 as in Table 3; line numbers refer to those files.
-- **Arms.** S0, S3, ON, OFF, ON+P, T1 and ST0 to ST2 as defined in Table 2. `production` is NSCAT's control mapping
+- **Arms.** S0, S3, ON, OFF, ON+P, ON+I, T1 and ST0 to ST2 as defined in Table 2. `production` is NSCAT's control mapping
   before this study. In the first campaign, `RQ4-Pseudonymiser` and `RQ4-Netconan` are the two masking arms (RQ4).
+- **Isolation check.** The three local models audited C1 to C7 once each with free-text isolation (ON+I), paired
+  with their IC2 audits in ON. `census-matching-isolation-check.csv` holds the kept findings, judged as IC2's were.
 - **Findings.** A finding is identified by `finding_id` (its audit and number; `TOOL-` and the check for the rule-based tool) or, in the mapping files, by
   `finding_sha` (a hash of its text). The records give the lines a finding cites and its check results, not its text.
 - **Audits.** `run` numbers the repeat audits of RQ3. A failed audit has no `audit_id` and no findings.
@@ -48,14 +50,20 @@ counted per audit and summed, cluster bootstraps with 2,000 resamples (a fixed s
   study; they contain addresses, names and credentials.
 - **Free text that quotes the configurations**: defect descriptions, adjudication reasons, the text of findings and the
   engineer's list of problems.
-- **The prompt-injection audits, the input-guard and masking-fix audits and the prompt leak scans** (397 of the paper's
-  732 audits), whose results the paper reports in Sections 4.8 and 4.7. The 335 audits in `audits/audits.csv` are those
-  behind the census-based figures.
+- **The prompt-injection audits, the input-guard and masking-fix audits, the audits of the new wordings, the revised
+  guard and isolation on the injection copies, and the prompt leak scans** (599 of the paper's 955 audits), whose results
+  the paper reports in Sections 4.8 and 4.7. The 356 audits in `audits/audits.csv` are those behind the census-based
+  figures.
 - **The analysis plan and its amendments** (listed in Table 7 of the paper), the run orders and the analysis scripts.
 - **The tuning configurations and tuning runs**, which chose settings and are not results.
 
 These are available from the corresponding author on reasonable request for academic verification, as the paper's
 Data availability statement sets out.
+
+## Versions
+
+- **v1.0**: first release.
+- **v1.1**: adds the isolation check, 21 audits of C1 to C7 in ON+I with their findings and census matching.
 
 ## Licence
 
