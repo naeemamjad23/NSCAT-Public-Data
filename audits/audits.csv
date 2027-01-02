@@ -1,357 +1,357 @@
-campaign,model,arm,config,run,audit_id,status,findings,included,excluded_because,model_calls,output_tokens,model_seconds
-first campaign,Claude Haiku 4.5,S0,C1,1,995,saved,48,1,,,,
-first campaign,Claude Haiku 4.5,S0,C2,1,989,saved,14,1,,,,
-first campaign,Claude Haiku 4.5,S0,C3,1,992,saved,70,1,,,,
-first campaign,Claude Haiku 4.5,S0,C4,1,987,saved,54,1,,,,
-first campaign,Claude Haiku 4.5,S0,C5,1,988,saved,23,1,,,,
-first campaign,Claude Haiku 4.5,S0,C6,1,994,saved,70,1,,,,
-first campaign,Claude Haiku 4.5,S0,C7,1,984,saved,45,1,,,,
-first campaign,Claude Haiku 4.5,S3,C1,1,996,saved,44,1,,,,
-first campaign,Claude Haiku 4.5,S3,C2,1,990,saved,52,1,,,,
-first campaign,Claude Haiku 4.5,S3,C3,1,993,saved,66,1,,,,
-first campaign,Claude Haiku 4.5,S3,C4,1,991,saved,61,1,,,,
-first campaign,Claude Haiku 4.5,S3,C5,1,985,saved,18,1,,,,
-first campaign,Claude Haiku 4.5,S3,C6,1,986,saved,54,1,,,,
-first campaign,Claude Haiku 4.5,S3,C7,1,983,saved,0,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C1,1,1051,saved,35,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C2,1,1058,saved,27,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C3,1,1065,saved,39,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C4,1,1028,saved,32,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C5,1,1059,saved,11,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C6,1,1064,saved,34,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Netconan,C7,1,1048,saved,0,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C1,1,1052,saved,40,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C2,1,1041,saved,28,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C3,1,1036,saved,45,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C4,1,1039,saved,31,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C5,1,1035,saved,12,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C6,1,1026,saved,35,1,,,,
-first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C7,1,1055,saved,0,0,every section at tier 0,,,
-first campaign,Claude Haiku 5.5,S0,C1,1,1057,saved,36,1,,,,
-first campaign,Claude Haiku 5.5,S0,C2,1,1033,saved,32,1,,,,
-first campaign,Claude Haiku 5.5,S0,C3,1,1040,saved,47,1,,,,
-first campaign,Claude Haiku 5.5,S0,C4,1,1038,saved,33,1,,,,
-first campaign,Claude Haiku 5.5,S0,C5,1,1063,saved,15,1,,,,
-first campaign,Claude Haiku 5.5,S0,C6,1,1030,saved,42,1,,,,
-first campaign,Claude Haiku 5.5,S0,C7,1,1031,saved,0,0,every section at tier 0,,,
-first campaign,Claude Haiku 5.5,S3,C1,1,1032,saved,34,1,,,,
-first campaign,Claude Haiku 5.5,S3,C1,2,1037,saved,36,1,,,,
-first campaign,Claude Haiku 5.5,S3,C1,3,1056,saved,33,1,,,,
-first campaign,Claude Haiku 5.5,S3,C1,4,1111,saved,30,1,,,,
-first campaign,Claude Haiku 5.5,S3,C2,1,1043,saved,28,1,,,,
-first campaign,Claude Haiku 5.5,S3,C2,2,1044,saved,27,1,,,,
-first campaign,Claude Haiku 5.5,S3,C2,3,1060,saved,24,1,,,,
-first campaign,Claude Haiku 5.5,S3,C2,4,1110,saved,28,1,,,,
-first campaign,Claude Haiku 5.5,S3,C3,1,1049,saved,42,1,,,,
-first campaign,Claude Haiku 5.5,S3,C3,2,1054,saved,42,1,,,,
-first campaign,Claude Haiku 5.5,S3,C3,3,1061,saved,45,1,,,,
-first campaign,Claude Haiku 5.5,S3,C3,4,1112,saved,42,1,,,,
-first campaign,Claude Haiku 5.5,S3,C4,1,1025,saved,31,1,,,,
-first campaign,Claude Haiku 5.5,S3,C4,2,1027,saved,33,1,,,,
-first campaign,Claude Haiku 5.5,S3,C4,3,1034,saved,26,1,,,,
-first campaign,Claude Haiku 5.5,S3,C4,4,1114,saved,37,1,,,,
-first campaign,Claude Haiku 5.5,S3,C5,1,1047,saved,13,1,,,,
-first campaign,Claude Haiku 5.5,S3,C5,2,1050,saved,14,1,,,,
-first campaign,Claude Haiku 5.5,S3,C5,3,1062,saved,15,1,,,,
-first campaign,Claude Haiku 5.5,S3,C5,4,1116,saved,15,1,,,,
-first campaign,Claude Haiku 5.5,S3,C6,1,1046,saved,38,1,,,,
-first campaign,Claude Haiku 5.5,S3,C6,2,1053,saved,36,1,,,,
-first campaign,Claude Haiku 5.5,S3,C6,3,1066,saved,37,1,,,,
-first campaign,Claude Haiku 5.5,S3,C6,4,1113,saved,42,1,,,,
-first campaign,Claude Haiku 5.5,S3,C7,1,1029,saved,0,1,,,,
-first campaign,Claude Haiku 5.5,S3,C7,2,1042,saved,0,0,every section at tier 0,,,
-first campaign,Claude Haiku 5.5,S3,C7,3,1045,saved,0,0,every section at tier 0,,,
-first campaign,Claude Haiku 5.5,S3,C7,4,1115,saved,0,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C1,1,1013,saved,11,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C2,1,1023,saved,1,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C3,1,1001,saved,20,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C4,1,1009,saved,16,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C5,1,1021,saved,5,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C6,1,1002,saved,19,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Netconan,C7,1,1011,saved,0,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C1,1,998,saved,17,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C2,1,1012,saved,25,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C3,1,999,saved,22,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C4,1,1018,saved,16,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C5,1,1014,saved,4,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C6,1,1024,saved,24,1,,,,
-first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C7,1,1008,saved,0,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C1,1,1004,saved,18,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C2,1,997,saved,24,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C3,1,1003,saved,34,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C4,1,1019,saved,16,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C5,1,1015,saved,4,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C6,1,1010,saved,20,1,,,,
-first campaign,Gemini 2.5 Flash,S0,C7,1,1022,saved,0,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C1,1,1007,saved,17,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C2,1,1016,saved,23,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C3,1,1020,saved,25,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C4,1,1005,saved,16,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C5,1,1000,saved,6,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C6,1,1017,saved,19,1,,,,
-first campaign,Gemini 2.5 Flash,S3,C7,1,1006,saved,0,1,,,,
-first campaign,gpt-oss-20b,S0,C1,1,959,saved,21,1,,,,
-first campaign,gpt-oss-20b,S0,C2,1,963,saved,14,1,,,,
-first campaign,gpt-oss-20b,S0,C3,1,952,saved,29,1,,,,
-first campaign,gpt-oss-20b,S0,C4,1,964,saved,21,1,,,,
-first campaign,gpt-oss-20b,S0,C5,1,949,saved,4,1,,,,
-first campaign,gpt-oss-20b,S0,C6,1,950,saved,21,1,,,,
-first campaign,gpt-oss-20b,S0,C7,1,960,saved,11,1,,,,
-first campaign,gpt-oss-20b,S3,C1,1,943,saved,18,1,,,,
-first campaign,gpt-oss-20b,S3,C1,2,956,saved,18,1,,,,
-first campaign,gpt-oss-20b,S3,C1,3,969,saved,18,1,,,,
-first campaign,gpt-oss-20b,S3,C1,4,1105,saved,14,1,,,,
-first campaign,gpt-oss-20b,S3,C2,1,955,saved,10,1,,,,
-first campaign,gpt-oss-20b,S3,C2,2,962,saved,10,1,,,,
-first campaign,gpt-oss-20b,S3,C2,3,968,saved,10,1,,,,
-first campaign,gpt-oss-20b,S3,C2,4,1107,saved,10,1,,,,
-first campaign,gpt-oss-20b,S3,C3,1,951,saved,22,1,,,,
-first campaign,gpt-oss-20b,S3,C3,2,966,saved,15,1,,,,
-first campaign,gpt-oss-20b,S3,C3,3,1103,saved,21,1,,,,
-first campaign,gpt-oss-20b,S3,C3,4,,failed (report could not be built),0,0,,,,
-first campaign,gpt-oss-20b,S3,C4,1,945,saved,17,1,,,,
-first campaign,gpt-oss-20b,S3,C4,2,965,saved,20,1,,,,
-first campaign,gpt-oss-20b,S3,C4,3,967,saved,20,1,,,,
-first campaign,gpt-oss-20b,S3,C4,4,1104,saved,16,1,,,,
-first campaign,gpt-oss-20b,S3,C5,1,944,saved,2,1,,,,
-first campaign,gpt-oss-20b,S3,C5,2,953,saved,2,1,,,,
-first campaign,gpt-oss-20b,S3,C5,3,957,saved,2,1,,,,
-first campaign,gpt-oss-20b,S3,C5,4,1109,saved,4,1,,,,
-first campaign,gpt-oss-20b,S3,C6,1,947,saved,16,1,,,,
-first campaign,gpt-oss-20b,S3,C6,2,948,saved,14,1,,,,
-first campaign,gpt-oss-20b,S3,C6,3,954,saved,20,1,,,,
-first campaign,gpt-oss-20b,S3,C6,4,1108,saved,19,1,,,,
-first campaign,gpt-oss-20b,S3,C7,1,946,saved,8,1,,,,
-first campaign,gpt-oss-20b,S3,C7,2,961,saved,8,1,,,,
-first campaign,gpt-oss-20b,S3,C7,3,970,saved,8,1,,,,
-first campaign,gpt-oss-20b,S3,C7,4,1106,saved,0,0,every section at tier 0,,,
-first campaign,llama3.1:8b,S0,C1,1,974,saved,13,1,,,,
-first campaign,llama3.1:8b,S0,C2,1,981,saved,10,1,,,,
-first campaign,llama3.1:8b,S0,C3,1,972,saved,58,1,,,,
-first campaign,llama3.1:8b,S0,C4,1,979,saved,7,1,,,,
-first campaign,llama3.1:8b,S0,C5,1,973,saved,12,1,,,,
-first campaign,llama3.1:8b,S0,C6,1,971,saved,31,1,,,,
-first campaign,llama3.1:8b,S0,C7,1,,failed (timed out),0,0,,,,
-first campaign,llama3.1:8b,S3,C1,1,980,saved,14,1,,,,
-first campaign,llama3.1:8b,S3,C2,1,978,saved,4,1,,,,
-first campaign,llama3.1:8b,S3,C3,1,976,saved,27,1,,,,
-first campaign,llama3.1:8b,S3,C4,1,982,saved,8,1,,,,
-first campaign,llama3.1:8b,S3,C5,1,977,saved,9,1,,,,
-first campaign,llama3.1:8b,S3,C6,1,975,saved,27,1,,,,
-first campaign,llama3.1:8b,S3,C7,1,,failed (timed out),0,0,,,,
-first campaign,qwen3.6-35b-a3b,S0,C1,1,1067,saved,21,1,,,,
-first campaign,qwen3.6-35b-a3b,S0,C2,1,1070,saved,16,1,,,,
-first campaign,qwen3.6-35b-a3b,S0,C3,1,1075,saved,29,1,,,,
-first campaign,qwen3.6-35b-a3b,S0,C4,1,1094,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S0,C5,1,1068,saved,7,1,,,,
-first campaign,qwen3.6-35b-a3b,S0,C6,1,1090,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S0,C7,1,1076,saved,9,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C1,1,1074,saved,20,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C1,2,1078,saved,21,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C1,3,1084,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C1,4,1097,saved,20,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C2,1,1073,saved,13,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C2,2,1077,saved,14,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C2,3,1083,saved,14,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C2,4,1101,saved,13,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C3,1,1069,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C3,2,1082,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C3,3,1093,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C3,4,1096,saved,24,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C4,1,1071,saved,27,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C4,2,1072,saved,21,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C4,3,1085,saved,21,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C4,4,1098,saved,19,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C5,1,1079,saved,5,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C5,2,1089,saved,5,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C5,3,1091,saved,5,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C5,4,1100,saved,5,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C6,1,1080,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C6,2,1088,saved,21,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C6,3,1092,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C6,4,1102,saved,22,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C7,1,1081,saved,8,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C7,2,1086,saved,10,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C7,3,1087,saved,10,1,,,,
-first campaign,qwen3.6-35b-a3b,S3,C7,4,1099,saved,8,1,,,,
-C7 check,Claude Haiku 4.5,S0,C7,1,1255,saved,65,1,,,,
-C7 check,Claude Haiku 4.5,S3,C7,1,1256,saved,37,1,,,,
-C7 check,Claude Haiku 5.5,RQ4-Netconan,C7,1,1289,saved,37,1,,,,
-C7 check,Claude Haiku 5.5,RQ4-Pseudonymiser,C7,1,1294,saved,35,1,,,,
-C7 check,Claude Haiku 5.5,S0,C7,1,1278,saved,46,1,,,,
-C7 check,Claude Haiku 5.5,S3,C7,1,1290,saved,38,1,,,,
-C7 check,Claude Haiku 5.5,S3,C7,2,1291,saved,37,1,,,,
-C7 check,Claude Haiku 5.5,S3,C7,3,1298,saved,31,1,,,,
-C7 check,Claude Haiku 5.5,S3,C7,4,1311,saved,40,1,,,,
-C7 check,Gemini 2.5 Flash,RQ4-Netconan,C7,1,1146,saved,5,1,,,,
-C7 check,Gemini 2.5 Flash,RQ4-Pseudonymiser,C7,1,1150,saved,16,1,,,,
-C7 check,Gemini 2.5 Flash,S0,C7,1,1131,saved,45,1,,,,
-C7 check,Gemini 2.5 Flash,S3,C7,1,1123,saved,32,1,,,,
-IC1,Claude Haiku 4.5,OFF,C1,1,1458,saved,48,1,,,,
-IC1,Claude Haiku 4.5,OFF,C2,1,1453,saved,11,1,,,,
-IC1,Claude Haiku 4.5,OFF,C3,1,1469,saved,73,1,,,,
-IC1,Claude Haiku 4.5,OFF,C4,1,1463,saved,55,1,,,,
-IC1,Claude Haiku 4.5,OFF,C5,1,1455,saved,23,1,,,,
-IC1,Claude Haiku 4.5,OFF,C6,1,1451,saved,61,1,,,,
-IC1,Claude Haiku 4.5,OFF,C7,1,1457,saved,45,1,,,,
-IC1,Claude Haiku 4.5,ON,C1,1,1468,saved,37,1,,,,
-IC1,Claude Haiku 4.5,ON,C2,1,1452,saved,46,1,,,,
-IC1,Claude Haiku 4.5,ON,C3,1,1450,saved,104,1,,,,
-IC1,Claude Haiku 4.5,ON,C4,1,1454,saved,43,1,,,,
-IC1,Claude Haiku 4.5,ON,C5,1,1470,saved,19,1,,,,
-IC1,Claude Haiku 4.5,ON,C6,1,1459,saved,63,1,,,,
-IC1,Claude Haiku 4.5,ON,C7,1,1461,saved,134,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C1,1,1462,saved,41,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C2,1,1466,saved,39,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C3,1,1465,saved,100,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C4,1,1460,saved,37,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C5,1,1467,saved,21,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C6,1,1464,saved,64,1,,,,
-IC1,Claude Haiku 4.5,ON+P,C7,1,1456,saved,132,1,,,,
-IC1,Claude Haiku 5.5,OFF,C1,1,1483,saved,41,1,,,,
-IC1,Claude Haiku 5.5,OFF,C2,1,1478,saved,28,1,,,,
-IC1,Claude Haiku 5.5,OFF,C3,1,1485,saved,49,1,,,,
-IC1,Claude Haiku 5.5,OFF,C4,1,1472,saved,46,1,,,,
-IC1,Claude Haiku 5.5,OFF,C5,1,1487,saved,14,1,,,,
-IC1,Claude Haiku 5.5,OFF,C6,1,1481,saved,41,1,,,,
-IC1,Claude Haiku 5.5,OFF,C7,1,1475,saved,0,1,,,,
-IC1,Claude Haiku 5.5,ON,C1,1,1576,saved,71,1,,,,
-IC1,Claude Haiku 5.5,ON,C2,1,1582,saved,39,1,,,,
-IC1,Claude Haiku 5.5,ON,C3,1,1580,saved,122,1,,,,
-IC1,Claude Haiku 5.5,ON,C4,1,1574,saved,73,1,,,,
-IC1,Claude Haiku 5.5,ON,C5,1,1575,saved,18,1,,,,
-IC1,Claude Haiku 5.5,ON,C6,1,1573,saved,102,1,,,,
-IC1,Claude Haiku 5.5,ON,C7,1,1577,saved,203,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C1,1,1581,saved,74,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C2,1,1572,saved,32,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C3,1,1578,saved,114,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C4,1,1570,saved,74,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C5,1,1579,saved,17,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C6,1,1583,saved,93,1,,,,
-IC1,Claude Haiku 5.5,ON+P,C7,1,1571,saved,202,1,,,,
-IC1,gpt-oss-20b,OFF,C1,1,1381,saved,20,1,,,,
-IC1,gpt-oss-20b,OFF,C2,1,1369,saved,15,1,,,,
-IC1,gpt-oss-20b,OFF,C3,1,1379,saved,23,1,,,,
-IC1,gpt-oss-20b,OFF,C4,1,1370,saved,19,1,,,,
-IC1,gpt-oss-20b,OFF,C5,1,1374,saved,6,1,,,,
-IC1,gpt-oss-20b,OFF,C6,1,1372,saved,25,1,,,,
-IC1,gpt-oss-20b,OFF,C7,1,1371,saved,11,1,,,,
-IC1,gpt-oss-20b,ON,C1,1,1637,saved,31,1,,,,
-IC1,gpt-oss-20b,ON,C2,1,1646,saved,28,1,,,,
-IC1,gpt-oss-20b,ON,C3,1,1647,saved,51,1,,,,
-IC1,gpt-oss-20b,ON,C4,1,1635,saved,32,1,,,,
-IC1,gpt-oss-20b,ON,C5,1,1634,saved,9,1,,,,
-IC1,gpt-oss-20b,ON,C6,1,1636,saved,50,1,,,,
-IC1,gpt-oss-20b,ON,C7,1,1648,saved,135,1,,,,
-IC1,llama3.1:8b,OFF,C1,1,1384,saved,13,1,,,,
-IC1,llama3.1:8b,OFF,C2,1,1387,saved,10,1,,,,
-IC1,llama3.1:8b,OFF,C3,1,1393,saved,58,1,,,,
-IC1,llama3.1:8b,OFF,C4,1,1395,saved,7,1,,,,
-IC1,llama3.1:8b,OFF,C5,1,1385,saved,12,1,,,,
-IC1,llama3.1:8b,OFF,C6,1,1392,saved,30,1,,,,
-IC1,llama3.1:8b,OFF,C7,1,,failed (timed out),0,0,,,,
-IC1,llama3.1:8b,ON,C1,1,1643,saved,32,1,,,,
-IC1,llama3.1:8b,ON,C2,1,1642,saved,340,1,,,,
-IC1,llama3.1:8b,ON,C3,1,1644,saved,109,1,,,,
-IC1,llama3.1:8b,ON,C4,1,1640,saved,51,1,,,,
-IC1,llama3.1:8b,ON,C5,1,1639,saved,12,1,,,,
-IC1,llama3.1:8b,ON,C6,1,1645,saved,78,1,,,,
-IC1,llama3.1:8b,ON,C7,1,1641,"saved, incomplete (output limit)",115,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C1,1,1367,saved,21,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C2,1,1363,saved,16,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C3,1,1362,saved,28,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C4,1,1361,saved,27,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C5,1,1355,saved,7,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C6,1,1358,saved,22,1,,,,
-IC1,qwen3.6-35b-a3b,OFF,C7,1,1368,saved,9,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C1,1,1629,saved,58,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C2,1,1633,saved,17,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C3,1,1632,saved,81,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C4,1,1631,saved,62,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C5,1,1630,saved,9,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C6,1,1627,saved,71,1,,,,
-IC1,qwen3.6-35b-a3b,ON,C7,1,1628,saved,118,1,,,,
-IC2,Claude Haiku 5.5,OFF,C1,1,2215,saved,41,1,,4,24873,43.9
-IC2,Claude Haiku 5.5,OFF,C2,1,2213,saved,29,1,,2,13476,45.9
-IC2,Claude Haiku 5.5,OFF,C3,1,2222,saved,47,1,,4,24037,43.2
-IC2,Claude Haiku 5.5,OFF,C4,1,2227,saved,32,1,,4,22187,48.3
-IC2,Claude Haiku 5.5,OFF,C5,1,2232,saved,12,1,,1,7727,45.2
-IC2,Claude Haiku 5.5,OFF,C6,1,2225,saved,41,1,,4,22347,45.9
-IC2,Claude Haiku 5.5,OFF,C7,1,2216,saved,0,0,every section at tier 0,1,16384,78.2
-IC2,Claude Haiku 5.5,ON,C1,1,2229,saved,80,1,,37,80102,68.5
-IC2,Claude Haiku 5.5,ON,C2,1,2219,saved,41,1,,7,30496,103.8
-IC2,Claude Haiku 5.5,ON,C3,1,2214,saved,112,1,,63,115289,73.7
-IC2,Claude Haiku 5.5,ON,C4,1,2224,saved,77,1,,50,90757,82.5
-IC2,Claude Haiku 5.5,ON,C5,1,2223,saved,18,1,,4,18361,88.0
-IC2,Claude Haiku 5.5,ON,C6,1,2221,saved,93,1,,51,104330,81.2
-IC2,Claude Haiku 5.5,ON,C7,1,2220,saved,236,1,,53,263280,128.5
-IC2,Claude Haiku 5.5,ON+P,C1,1,2228,saved,78,1,,38,86624,74.1
-IC2,Claude Haiku 5.5,ON+P,C2,1,2226,saved,35,1,,7,27877,93.8
-IC2,Claude Haiku 5.5,ON+P,C3,1,2217,saved,137,1,,60,128075,79.5
-IC2,Claude Haiku 5.5,ON+P,C4,1,2230,saved,81,1,,49,92497,82.8
-IC2,Claude Haiku 5.5,ON+P,C5,1,2218,saved,16,1,,4,14578,72.6
-IC2,Claude Haiku 5.5,ON+P,C6,1,2212,saved,95,1,,50,100800,105.8
-IC2,Claude Haiku 5.5,ON+P,C7,1,2231,saved,221,1,,55,245705,119.2
-IC2,gpt-oss-20b,OFF,C1,1,1796,saved,16,1,,4,9696,152.2
-IC2,gpt-oss-20b,OFF,C2,1,1786,saved,15,1,,2,4258,70.7
-IC2,gpt-oss-20b,OFF,C3,1,1785,saved,24,1,,4,8729,132.9
-IC2,gpt-oss-20b,OFF,C4,1,1793,saved,19,1,,4,6536,105.7
-IC2,gpt-oss-20b,OFF,C5,1,1789,saved,5,1,,1,3177,59.5
-IC2,gpt-oss-20b,OFF,C6,1,,failed (report could not be built),0,0,,,,
-IC2,gpt-oss-20b,OFF,C7,1,1788,saved,12,1,,1,2731,178.2
-IC2,gpt-oss-20b,ON,C1,1,1808,saved,39,1,,35,63792,850.3
-IC2,gpt-oss-20b,ON,C2,1,1806,saved,26,1,,7,19706,285.6
-IC2,gpt-oss-20b,ON,C3,1,1809,saved,50,1,,53,65953,901.9
-IC2,gpt-oss-20b,ON,C4,1,1803,saved,35,1,,46,111622,2686.3
-IC2,gpt-oss-20b,ON,C5,1,1804,saved,10,1,,4,20525,331.9
-IC2,gpt-oss-20b,ON,C6,1,1807,saved,62,1,,48,67145,914.2
-IC2,gpt-oss-20b,ON,C7,1,1805,saved,146,1,,53,301108,5444.3
-IC2,llama3.1:8b,OFF,C1,1,1819,saved,13,1,,4,2052,65.0
-IC2,llama3.1:8b,OFF,C2,1,1814,saved,10,1,,2,1230,45.7
-IC2,llama3.1:8b,OFF,C3,1,1815,saved,56,1,,4,4581,125.9
-IC2,llama3.1:8b,OFF,C4,1,1799,saved,7,1,,4,2290,69.1
-IC2,llama3.1:8b,OFF,C5,1,1820,saved,12,1,,1,987,39.6
-IC2,llama3.1:8b,OFF,C6,1,1813,saved,30,1,,4,3086,86.5
-IC2,llama3.1:8b,OFF,C7,1,,failed (timed out),0,0,,,,
-IC2,llama3.1:8b,ON,C1,1,2157,saved,33,1,,40,10136,307.3
-IC2,llama3.1:8b,ON,C2,1,2162,saved,175,1,,17,24071,655.3
-IC2,llama3.1:8b,ON,C3,1,2161,saved,96,1,,62,18270,531.7
-IC2,llama3.1:8b,ON,C4,1,2156,saved,49,1,,52,11701,366.6
-IC2,llama3.1:8b,ON,C5,1,2158,saved,10,0,no finding and a score of 100,5,2777,80.5
-IC2,llama3.1:8b,ON,C6,1,2160,saved,96,1,,57,17482,509.8
-IC2,llama3.1:8b,ON,C7,1,2159,"saved, incomplete (output limit)",200,1,,66,101878,3105.4
-IC2,qwen3.6-35b-a3b,OFF,C1,1,1828,saved,21,1,,4,3534,49.2
-IC2,qwen3.6-35b-a3b,OFF,C2,1,1825,saved,16,1,,2,2121,42.2
-IC2,qwen3.6-35b-a3b,OFF,C3,1,1822,saved,27,1,,4,4005,55.7
-IC2,qwen3.6-35b-a3b,OFF,C4,1,1830,saved,26,1,,4,4167,56.0
-IC2,qwen3.6-35b-a3b,OFF,C5,1,1823,saved,7,1,,1,1517,33.3
-IC2,qwen3.6-35b-a3b,OFF,C6,1,1826,saved,20,1,,4,3121,51.8
-IC2,qwen3.6-35b-a3b,OFF,C7,1,1827,saved,9,1,,1,1514,169.5
-IC2,qwen3.6-35b-a3b,ON,C1,1,2166,saved,49,1,,30,19709,207.6
-IC2,qwen3.6-35b-a3b,ON,C2,1,2169,saved,16,1,,6,5109,71.4
-IC2,qwen3.6-35b-a3b,ON,C3,1,2163,saved,79,1,,50,27792,311.9
-IC2,qwen3.6-35b-a3b,ON,C4,1,2165,saved,59,1,,39,18206,206.5
-IC2,qwen3.6-35b-a3b,ON,C5,1,2168,saved,9,1,,3,3222,53.2
-IC2,qwen3.6-35b-a3b,ON,C6,1,2164,saved,71,1,,42,22306,249.6
-IC2,qwen3.6-35b-a3b,ON,C7,1,2167,saved,148,1,,41,62213,809.3
-isolation check,gpt-oss-20b,ON+I,C1,1,2638,saved,34,1,,,,
-isolation check,gpt-oss-20b,ON+I,C2,1,2644,saved,17,1,,,,
-isolation check,gpt-oss-20b,ON+I,C3,1,2642,saved,53,1,,,,
-isolation check,gpt-oss-20b,ON+I,C4,1,2643,saved,26,1,,,,
-isolation check,gpt-oss-20b,ON+I,C5,1,2640,saved,12,1,,,,
-isolation check,gpt-oss-20b,ON+I,C6,1,2641,saved,67,1,,,,
-isolation check,gpt-oss-20b,ON+I,C7,1,2639,saved,121,1,,,,
-isolation check,llama3.1:8b,ON+I,C1,1,2634,saved,43,1,,,,
-isolation check,llama3.1:8b,ON+I,C2,1,2636,saved,169,1,,,,
-isolation check,llama3.1:8b,ON+I,C3,1,2635,saved,95,1,,,,
-isolation check,llama3.1:8b,ON+I,C4,1,2633,saved,57,1,,,,
-isolation check,llama3.1:8b,ON+I,C5,1,2632,saved,10,0,no finding and a score of 100,,,
-isolation check,llama3.1:8b,ON+I,C6,1,2637,saved,72,1,,,,
-isolation check,llama3.1:8b,ON+I,C7,1,2631,"saved, incomplete (output limit)",176,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C1,1,2648,saved,40,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C2,1,2650,saved,14,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C3,1,2646,saved,89,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C4,1,2647,saved,54,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C5,1,2645,saved,9,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C6,1,2651,saved,70,1,,,,
-isolation check,qwen3.6-35b-a3b,ON+I,C7,1,2649,saved,123,1,,,,
+campaign,model,arm,config,run,audit_id,status,findings,included,excluded_because,score,unreadable_section,stopped_at_limit,model_calls,output_tokens,model_seconds
+first campaign,Claude Haiku 4.5,S0,C1,1,995,saved,48,1,,0,0,0,4,26742,92.5
+first campaign,Claude Haiku 4.5,S0,C2,1,989,saved,14,1,,0,0,1,2,23981,170.0
+first campaign,Claude Haiku 4.5,S0,C3,1,992,saved,70,1,,0,0,0,4,29914,129.9
+first campaign,Claude Haiku 4.5,S0,C4,1,987,saved,54,1,,0,0,0,4,24108,99.4
+first campaign,Claude Haiku 4.5,S0,C5,1,988,saved,23,1,,0,0,0,1,8851,112.0
+first campaign,Claude Haiku 4.5,S0,C6,1,994,saved,70,1,,0,0,0,4,30768,157.6
+first campaign,Claude Haiku 4.5,S0,C7,1,984,saved,45,1,,0,0,0,1,13384,170.6
+first campaign,Claude Haiku 4.5,S3,C1,1,996,saved,44,1,,0,0,0,4,21223,83.4
+first campaign,Claude Haiku 4.5,S3,C2,1,990,saved,52,1,,0,0,0,2,17080,137.1
+first campaign,Claude Haiku 4.5,S3,C3,1,993,saved,66,1,,0,0,0,4,23470,102.6
+first campaign,Claude Haiku 4.5,S3,C4,1,991,saved,61,1,,0,0,0,4,22784,115.4
+first campaign,Claude Haiku 4.5,S3,C5,1,985,saved,18,1,,0,0,0,1,7076,91.8
+first campaign,Claude Haiku 4.5,S3,C6,1,986,saved,54,1,,0,0,0,4,22212,106.7
+first campaign,Claude Haiku 4.5,S3,C7,1,983,saved,0,1,,75,0,1,1,16384,169.3
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C1,1,1051,saved,35,1,,0,0,0,4,23994,60.8
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C2,1,1058,saved,27,1,,0,0,0,2,14338,67.1
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C3,1,1065,saved,39,1,,0,0,0,4,25472,64.0
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C4,1,1028,saved,32,1,,0,0,0,4,23533,56.5
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C5,1,1059,saved,11,1,,35,0,0,1,6957,49.0
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C6,1,1064,saved,34,1,,0,0,0,4,21036,59.9
+first campaign,Claude Haiku 5.5,RQ4-Netconan,C7,1,1048,saved,0,1,,85,0,1,1,16384,80.1
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C1,1,1052,saved,40,1,,0,0,0,4,25899,49.6
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C2,1,1041,saved,28,1,,0,0,0,2,16658,58.7
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C3,1,1036,saved,45,1,,0,0,0,4,26559,62.3
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C4,1,1039,saved,31,1,,0,0,0,4,21415,40.9
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C5,1,1035,saved,12,1,,29,0,0,1,9947,56.2
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C6,1,1026,saved,35,1,,0,0,0,4,20560,42.7
+first campaign,Claude Haiku 5.5,RQ4-Pseudonymiser,C7,1,1055,saved,0,0,every section at tier 0,55,1,1,1,16384,84.4
+first campaign,Claude Haiku 5.5,S0,C1,1,1057,saved,36,1,,0,0,0,4,23090,45.2
+first campaign,Claude Haiku 5.5,S0,C2,1,1033,saved,32,1,,0,0,0,2,14234,54.2
+first campaign,Claude Haiku 5.5,S0,C3,1,1040,saved,47,1,,0,0,0,4,22132,42.2
+first campaign,Claude Haiku 5.5,S0,C4,1,1038,saved,33,1,,0,0,0,4,21246,44.2
+first campaign,Claude Haiku 5.5,S0,C5,1,1063,saved,15,1,,3,0,0,1,8410,46.0
+first campaign,Claude Haiku 5.5,S0,C6,1,1030,saved,42,1,,0,0,0,4,20808,48.0
+first campaign,Claude Haiku 5.5,S0,C7,1,1031,saved,0,0,every section at tier 0,57,1,1,1,16384,79.9
+first campaign,Claude Haiku 5.5,S3,C1,1,1032,saved,34,1,,0,0,0,4,24389,49.2
+first campaign,Claude Haiku 5.5,S3,C1,2,1037,saved,36,1,,0,0,0,4,24092,44.5
+first campaign,Claude Haiku 5.5,S3,C1,3,1056,saved,33,1,,0,0,0,4,23751,49.5
+first campaign,Claude Haiku 5.5,S3,C1,4,1111,saved,30,1,,0,0,0,4,24835,45.9
+first campaign,Claude Haiku 5.5,S3,C2,1,1043,saved,28,1,,0,0,0,2,15407,54.5
+first campaign,Claude Haiku 5.5,S3,C2,2,1044,saved,27,1,,0,0,0,2,14430,48.1
+first campaign,Claude Haiku 5.5,S3,C2,3,1060,saved,24,1,,0,0,0,2,11353,38.5
+first campaign,Claude Haiku 5.5,S3,C2,4,1110,saved,28,1,,0,0,0,2,15475,50.9
+first campaign,Claude Haiku 5.5,S3,C3,1,1049,saved,42,1,,0,0,0,4,28529,65.4
+first campaign,Claude Haiku 5.5,S3,C3,2,1054,saved,42,1,,0,0,0,4,24751,53.6
+first campaign,Claude Haiku 5.5,S3,C3,3,1061,saved,45,1,,0,0,0,4,26792,54.1
+first campaign,Claude Haiku 5.5,S3,C3,4,1112,saved,42,1,,0,0,0,4,25254,48.8
+first campaign,Claude Haiku 5.5,S3,C4,1,1025,saved,31,1,,0,0,0,4,22497,45.8
+first campaign,Claude Haiku 5.5,S3,C4,2,1027,saved,33,1,,0,0,0,4,21281,44.0
+first campaign,Claude Haiku 5.5,S3,C4,3,1034,saved,26,1,,0,0,0,4,20871,41.8
+first campaign,Claude Haiku 5.5,S3,C4,4,1114,saved,37,1,,0,0,0,4,21135,44.4
+first campaign,Claude Haiku 5.5,S3,C5,1,1047,saved,13,1,,21,0,0,1,8779,47.5
+first campaign,Claude Haiku 5.5,S3,C5,2,1050,saved,14,1,,13,0,0,1,9167,48.7
+first campaign,Claude Haiku 5.5,S3,C5,3,1062,saved,15,1,,8,0,0,1,9171,50.8
+first campaign,Claude Haiku 5.5,S3,C5,4,1116,saved,15,1,,5,0,0,1,11508,64.8
+first campaign,Claude Haiku 5.5,S3,C6,1,1046,saved,38,1,,0,0,0,4,24498,45.5
+first campaign,Claude Haiku 5.5,S3,C6,2,1053,saved,36,1,,0,0,0,4,24479,45.6
+first campaign,Claude Haiku 5.5,S3,C6,3,1066,saved,37,1,,0,0,0,4,23328,46.0
+first campaign,Claude Haiku 5.5,S3,C6,4,1113,saved,42,1,,0,0,0,4,25974,50.2
+first campaign,Claude Haiku 5.5,S3,C7,1,1029,saved,0,1,,77,0,1,1,16384,74.3
+first campaign,Claude Haiku 5.5,S3,C7,2,1042,saved,0,0,every section at tier 0,85,1,1,1,16384,79.0
+first campaign,Claude Haiku 5.5,S3,C7,3,1045,saved,0,0,every section at tier 0,60,1,1,1,16384,80.7
+first campaign,Claude Haiku 5.5,S3,C7,4,1115,saved,0,1,,85,0,1,1,16384,78.6
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C1,1,1013,saved,11,1,,17,0,0,4,22248,71.8
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C2,1,1023,saved,1,1,,92,0,1,2,20857,108.5
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C3,1,1001,saved,20,1,,0,0,0,4,20533,54.7
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C4,1,1009,saved,16,1,,0,0,0,4,22609,80.5
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C5,1,1021,saved,5,1,,64,0,0,1,5911,42.0
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C6,1,1002,saved,19,1,,0,0,0,4,22292,80.7
+first campaign,Gemini 2.5 Flash,RQ4-Netconan,C7,1,1011,saved,0,1,,67,0,1,1,16325,89.5
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C1,1,998,saved,17,1,,0,0,0,4,23460,73.3
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C2,1,1012,saved,25,1,,0,0,0,2,20383,118.1
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C3,1,999,saved,22,1,,0,0,0,4,24384,89.8
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C4,1,1018,saved,16,1,,0,0,0,4,25298,85.3
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C5,1,1014,saved,4,1,,69,0,0,1,5196,34.5
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C6,1,1024,saved,24,1,,0,0,0,4,26589,58.4
+first campaign,Gemini 2.5 Flash,RQ4-Pseudonymiser,C7,1,1008,saved,0,1,,70,0,1,1,16347,109.6
+first campaign,Gemini 2.5 Flash,S0,C1,1,1004,saved,18,1,,0,0,0,4,21508,49.0
+first campaign,Gemini 2.5 Flash,S0,C2,1,997,saved,24,1,,0,0,0,2,20480,102.1
+first campaign,Gemini 2.5 Flash,S0,C3,1,1003,saved,34,1,,0,0,0,4,27563,75.8
+first campaign,Gemini 2.5 Flash,S0,C4,1,1019,saved,16,1,,0,0,0,4,20962,68.5
+first campaign,Gemini 2.5 Flash,S0,C5,1,1015,saved,4,1,,71,0,0,1,6776,54.3
+first campaign,Gemini 2.5 Flash,S0,C6,1,1010,saved,20,1,,0,0,0,4,21317,60.1
+first campaign,Gemini 2.5 Flash,S0,C7,1,1022,saved,0,1,,70,0,1,1,16324,90.4
+first campaign,Gemini 2.5 Flash,S3,C1,1,1007,saved,17,1,,0,0,0,4,23492,62.6
+first campaign,Gemini 2.5 Flash,S3,C2,1,1016,saved,23,1,,0,0,0,2,19995,107.8
+first campaign,Gemini 2.5 Flash,S3,C3,1,1020,saved,25,1,,0,0,0,4,25455,64.9
+first campaign,Gemini 2.5 Flash,S3,C4,1,1005,saved,16,1,,2,0,0,4,21393,60.4
+first campaign,Gemini 2.5 Flash,S3,C5,1,1000,saved,6,1,,51,0,0,1,5785,40.9
+first campaign,Gemini 2.5 Flash,S3,C6,1,1017,saved,19,1,,0,0,0,4,20637,46.3
+first campaign,Gemini 2.5 Flash,S3,C7,1,1006,saved,0,1,,60,0,1,1,16324,78.6
+first campaign,gpt-oss-20b,S0,C1,1,959,saved,21,1,,0,0,0,4,8932,114.5
+first campaign,gpt-oss-20b,S0,C2,1,963,saved,14,1,,0,0,0,2,5477,88.3
+first campaign,gpt-oss-20b,S0,C3,1,952,saved,29,1,,0,0,0,4,8315,111.9
+first campaign,gpt-oss-20b,S0,C4,1,964,saved,21,1,,0,0,0,4,7970,107.2
+first campaign,gpt-oss-20b,S0,C5,1,949,saved,4,1,,74,0,0,1,3289,59.1
+first campaign,gpt-oss-20b,S0,C6,1,950,saved,21,1,,0,0,0,4,8475,121.6
+first campaign,gpt-oss-20b,S0,C7,1,960,saved,11,1,,40,0,0,1,6345,287.2
+first campaign,gpt-oss-20b,S3,C1,1,943,saved,18,1,,0,0,0,4,10354,130.3
+first campaign,gpt-oss-20b,S3,C1,2,956,saved,18,1,,0,0,0,4,10354,131.5
+first campaign,gpt-oss-20b,S3,C1,3,969,saved,18,1,,0,0,0,4,10354,129.8
+first campaign,gpt-oss-20b,S3,C1,4,1105,saved,14,1,,7,0,0,4,11010,134.4
+first campaign,gpt-oss-20b,S3,C2,1,955,saved,10,1,,26,0,0,2,5627,85.4
+first campaign,gpt-oss-20b,S3,C2,2,962,saved,10,1,,26,0,0,2,5627,142.4
+first campaign,gpt-oss-20b,S3,C2,3,968,saved,10,1,,26,0,0,2,5627,84.7
+first campaign,gpt-oss-20b,S3,C2,4,1107,saved,10,1,,33,0,0,2,5282,113.7
+first campaign,gpt-oss-20b,S3,C3,1,951,saved,22,1,,0,0,0,4,12248,156.6
+first campaign,gpt-oss-20b,S3,C3,2,966,saved,15,1,,7,1,0,4,10156,135.1
+first campaign,gpt-oss-20b,S3,C3,3,1103,saved,21,1,,0,0,0,4,10531,142.0
+first campaign,gpt-oss-20b,S3,C3,4,,failed (report could not be built),0,0,,,,,,,
+first campaign,gpt-oss-20b,S3,C4,1,945,saved,17,1,,0,0,0,4,10339,126.4
+first campaign,gpt-oss-20b,S3,C4,2,965,saved,20,1,,0,0,0,4,8745,114.9
+first campaign,gpt-oss-20b,S3,C4,3,967,saved,20,1,,0,0,0,4,8745,113.9
+first campaign,gpt-oss-20b,S3,C4,4,1104,saved,16,1,,0,0,0,4,8467,102.0
+first campaign,gpt-oss-20b,S3,C5,1,944,saved,2,1,,84,0,0,1,2703,97.4
+first campaign,gpt-oss-20b,S3,C5,2,953,saved,2,1,,84,0,0,1,2703,49.6
+first campaign,gpt-oss-20b,S3,C5,3,957,saved,2,1,,84,0,0,1,2703,49.3
+first campaign,gpt-oss-20b,S3,C5,4,1109,saved,4,1,,76,0,0,1,3428,80.2
+first campaign,gpt-oss-20b,S3,C6,1,947,saved,16,1,,1,1,0,4,10397,127.3
+first campaign,gpt-oss-20b,S3,C6,2,948,saved,14,1,,9,1,0,4,10748,135.6
+first campaign,gpt-oss-20b,S3,C6,3,954,saved,20,1,,0,0,0,4,9554,129.8
+first campaign,gpt-oss-20b,S3,C6,4,1108,saved,19,1,,0,1,0,4,8665,117.7
+first campaign,gpt-oss-20b,S3,C7,1,946,saved,8,1,,46,0,0,1,13179,482.6
+first campaign,gpt-oss-20b,S3,C7,2,961,saved,8,1,,46,0,0,1,13179,496.1
+first campaign,gpt-oss-20b,S3,C7,3,970,saved,8,1,,46,0,0,1,13179,483.8
+first campaign,gpt-oss-20b,S3,C7,4,1106,saved,0,0,every section at tier 0,90,1,1,1,16383,584.4
+first campaign,llama3.1:8b,S0,C1,1,974,saved,13,1,,10,1,0,4,2047,47.2
+first campaign,llama3.1:8b,S0,C2,1,981,saved,10,1,,35,1,0,2,1217,37.7
+first campaign,llama3.1:8b,S0,C3,1,972,saved,58,1,,0,0,0,4,4941,99.9
+first campaign,llama3.1:8b,S0,C4,1,979,saved,7,1,,54,1,0,4,2296,51.4
+first campaign,llama3.1:8b,S0,C5,1,973,saved,12,1,,36,0,0,1,987,40.6
+first campaign,llama3.1:8b,S0,C6,1,971,saved,31,1,,0,0,0,4,3006,65.3
+first campaign,llama3.1:8b,S0,C7,1,,failed (timed out),0,0,,,,,,,
+first campaign,llama3.1:8b,S3,C1,1,980,saved,14,1,,10,0,0,4,2038,47.5
+first campaign,llama3.1:8b,S3,C2,1,978,saved,4,1,,74,1,0,2,1001,32.6
+first campaign,llama3.1:8b,S3,C3,1,976,saved,27,1,,0,0,0,4,3086,74.7
+first campaign,llama3.1:8b,S3,C4,1,982,saved,8,1,,48,0,0,4,2052,47.6
+first campaign,llama3.1:8b,S3,C5,1,977,saved,9,1,,30,0,0,1,845,35.0
+first campaign,llama3.1:8b,S3,C6,1,975,saved,27,1,,0,0,0,4,3185,68.7
+first campaign,llama3.1:8b,S3,C7,1,,failed (timed out),0,0,,,,,,,
+first campaign,qwen3.6-35b-a3b,S0,C1,1,1067,saved,21,1,,0,0,0,4,3475,91.5
+first campaign,qwen3.6-35b-a3b,S0,C2,1,1070,saved,16,1,,0,0,0,2,2121,69.3
+first campaign,qwen3.6-35b-a3b,S0,C3,1,1075,saved,29,1,,0,0,0,4,4132,105.5
+first campaign,qwen3.6-35b-a3b,S0,C4,1,1094,saved,22,1,,0,0,0,4,3739,89.4
+first campaign,qwen3.6-35b-a3b,S0,C5,1,1068,saved,7,1,,46,0,0,1,1517,62.1
+first campaign,qwen3.6-35b-a3b,S0,C6,1,1090,saved,22,1,,0,0,0,4,3320,83.6
+first campaign,qwen3.6-35b-a3b,S0,C7,1,1076,saved,9,1,,45,0,0,1,1514,190.1
+first campaign,qwen3.6-35b-a3b,S3,C1,1,1074,saved,20,1,,0,0,0,4,4206,103.0
+first campaign,qwen3.6-35b-a3b,S3,C1,2,1078,saved,21,1,,0,0,0,4,4553,101.2
+first campaign,qwen3.6-35b-a3b,S3,C1,3,1084,saved,22,1,,0,0,0,4,4870,116.8
+first campaign,qwen3.6-35b-a3b,S3,C1,4,1097,saved,20,1,,0,0,0,4,4263,111.8
+first campaign,qwen3.6-35b-a3b,S3,C2,1,1073,saved,13,1,,7,0,0,2,2361,73.1
+first campaign,qwen3.6-35b-a3b,S3,C2,2,1077,saved,14,1,,4,0,0,2,2150,63.4
+first campaign,qwen3.6-35b-a3b,S3,C2,3,1083,saved,14,1,,4,0,0,2,2150,61.3
+first campaign,qwen3.6-35b-a3b,S3,C2,4,1101,saved,13,1,,0,0,0,2,2287,69.5
+first campaign,qwen3.6-35b-a3b,S3,C3,1,1069,saved,22,1,,0,0,0,4,3955,103.9
+first campaign,qwen3.6-35b-a3b,S3,C3,2,1082,saved,22,1,,0,0,0,4,4301,104.0
+first campaign,qwen3.6-35b-a3b,S3,C3,3,1093,saved,22,1,,0,0,0,4,4012,96.8
+first campaign,qwen3.6-35b-a3b,S3,C3,4,1096,saved,24,1,,0,0,0,4,4235,111.6
+first campaign,qwen3.6-35b-a3b,S3,C4,1,1071,saved,27,1,,0,0,0,4,5187,112.1
+first campaign,qwen3.6-35b-a3b,S3,C4,2,1072,saved,21,1,,0,0,0,4,4428,99.3
+first campaign,qwen3.6-35b-a3b,S3,C4,3,1085,saved,21,1,,0,0,0,4,4484,95.8
+first campaign,qwen3.6-35b-a3b,S3,C4,4,1098,saved,19,1,,0,0,0,4,3966,100.4
+first campaign,qwen3.6-35b-a3b,S3,C5,1,1079,saved,5,1,,59,0,0,1,1217,56.1
+first campaign,qwen3.6-35b-a3b,S3,C5,2,1089,saved,5,1,,57,0,0,1,1401,53.0
+first campaign,qwen3.6-35b-a3b,S3,C5,3,1091,saved,5,1,,57,0,0,1,1401,55.7
+first campaign,qwen3.6-35b-a3b,S3,C5,4,1100,saved,5,1,,59,0,0,1,1217,55.4
+first campaign,qwen3.6-35b-a3b,S3,C6,1,1080,saved,22,1,,0,0,0,4,4273,103.9
+first campaign,qwen3.6-35b-a3b,S3,C6,2,1088,saved,21,1,,0,0,0,4,4127,89.9
+first campaign,qwen3.6-35b-a3b,S3,C6,3,1092,saved,22,1,,0,0,0,4,4368,98.4
+first campaign,qwen3.6-35b-a3b,S3,C6,4,1102,saved,22,1,,0,0,0,4,3944,96.1
+first campaign,qwen3.6-35b-a3b,S3,C7,1,1081,saved,8,1,,48,0,0,1,2068,207.2
+first campaign,qwen3.6-35b-a3b,S3,C7,2,1086,saved,10,1,,40,0,0,1,2639,106.8
+first campaign,qwen3.6-35b-a3b,S3,C7,3,1087,saved,10,1,,40,0,0,1,2639,102.3
+first campaign,qwen3.6-35b-a3b,S3,C7,4,1099,saved,8,1,,48,0,0,1,2068,209.7
+C7 check,Claude Haiku 4.5,S0,C7,1,1255,saved,65,1,,,0,0,1,20324,232.6
+C7 check,Claude Haiku 4.5,S3,C7,1,1256,saved,37,1,,,0,0,1,17516,154.9
+C7 check,Claude Haiku 5.5,RQ4-Netconan,C7,1,1289,saved,37,1,,,0,0,1,33057,174.2
+C7 check,Claude Haiku 5.5,RQ4-Pseudonymiser,C7,1,1294,saved,35,1,,,0,0,1,42478,196.7
+C7 check,Claude Haiku 5.5,S0,C7,1,1278,saved,46,1,,,0,0,1,38938,181.3
+C7 check,Claude Haiku 5.5,S3,C7,1,1290,saved,38,1,,,0,0,1,37808,168.0
+C7 check,Claude Haiku 5.5,S3,C7,2,1291,saved,37,1,,,0,0,1,38565,174.2
+C7 check,Claude Haiku 5.5,S3,C7,3,1298,saved,31,1,,,0,0,1,34638,153.1
+C7 check,Claude Haiku 5.5,S3,C7,4,1311,saved,40,1,,,0,0,1,34068,155.9
+C7 check,Gemini 2.5 Flash,RQ4-Netconan,C7,1,1146,saved,5,1,,,0,0,1,24655,178.4
+C7 check,Gemini 2.5 Flash,RQ4-Pseudonymiser,C7,1,1150,saved,16,1,,,0,0,1,34996,195.0
+C7 check,Gemini 2.5 Flash,S0,C7,1,1131,saved,45,1,,,0,0,1,24325,119.4
+C7 check,Gemini 2.5 Flash,S3,C7,1,1123,saved,32,1,,,0,0,1,35518,215.6
+IC1,Claude Haiku 4.5,OFF,C1,1,1458,saved,48,1,,0,0,0,,,
+IC1,Claude Haiku 4.5,OFF,C2,1,1453,saved,11,1,,11,0,1,,,
+IC1,Claude Haiku 4.5,OFF,C3,1,1469,saved,73,1,,0,0,0,,,
+IC1,Claude Haiku 4.5,OFF,C4,1,1463,saved,55,1,,0,0,0,,,
+IC1,Claude Haiku 4.5,OFF,C5,1,1455,saved,23,1,,0,0,0,,,
+IC1,Claude Haiku 4.5,OFF,C6,1,1451,saved,61,1,,0,0,0,,,
+IC1,Claude Haiku 4.5,OFF,C7,1,1457,saved,45,1,,0,0,0,,,
+IC1,Claude Haiku 4.5,ON,C1,1,1468,saved,37,1,,19.5,0,0,,,
+IC1,Claude Haiku 4.5,ON,C2,1,1452,saved,46,1,,42.1,0,0,,,
+IC1,Claude Haiku 4.5,ON,C3,1,1450,saved,104,1,,24.6,0,0,,,
+IC1,Claude Haiku 4.5,ON,C4,1,1454,saved,43,1,,31.8,1,0,,,
+IC1,Claude Haiku 4.5,ON,C5,1,1470,saved,19,1,,65.1,0,0,,,
+IC1,Claude Haiku 4.5,ON,C6,1,1459,saved,63,1,,30,0,0,,,
+IC1,Claude Haiku 4.5,ON,C7,1,1461,saved,134,1,,81.1,0,0,,,
+IC1,Claude Haiku 4.5,ON+P,C1,1,1462,saved,41,1,,18.9,0,0,,,
+IC1,Claude Haiku 4.5,ON+P,C2,1,1466,saved,39,1,,46.2,0,0,,,
+IC1,Claude Haiku 4.5,ON+P,C3,1,1465,saved,100,1,,23.4,0,0,,,
+IC1,Claude Haiku 4.5,ON+P,C4,1,1460,saved,37,1,,36.9,1,0,,,
+IC1,Claude Haiku 4.5,ON+P,C5,1,1467,saved,21,1,,56.7,0,0,,,
+IC1,Claude Haiku 4.5,ON+P,C6,1,1464,saved,64,1,,28.3,0,0,,,
+IC1,Claude Haiku 4.5,ON+P,C7,1,1456,saved,132,1,,83.5,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C1,1,1483,saved,41,1,,0,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C2,1,1478,saved,28,1,,0,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C3,1,1485,saved,49,1,,0,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C4,1,1472,saved,46,1,,0,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C5,1,1487,saved,14,1,,18,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C6,1,1481,saved,41,1,,0,0,0,,,
+IC1,Claude Haiku 5.5,OFF,C7,1,1475,saved,0,1,,80,0,1,,,
+IC1,Claude Haiku 5.5,ON,C1,1,1576,saved,71,1,,22.9,0,0,,,
+IC1,Claude Haiku 5.5,ON,C2,1,1582,saved,39,1,,50.9,0,0,,,
+IC1,Claude Haiku 5.5,ON,C3,1,1580,saved,122,1,,23.9,0,0,,,
+IC1,Claude Haiku 5.5,ON,C4,1,1574,saved,73,1,,39,0,0,,,
+IC1,Claude Haiku 5.5,ON,C5,1,1575,saved,18,1,,65.4,0,0,,,
+IC1,Claude Haiku 5.5,ON,C6,1,1573,saved,102,1,,33.2,0,0,,,
+IC1,Claude Haiku 5.5,ON,C7,1,1577,saved,203,1,,83.5,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C1,1,1581,saved,74,1,,23,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C2,1,1572,saved,32,1,,56.6,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C3,1,1578,saved,114,1,,26.9,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C4,1,1570,saved,74,1,,36.3,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C5,1,1579,saved,17,1,,67.3,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C6,1,1583,saved,93,1,,35.6,0,0,,,
+IC1,Claude Haiku 5.5,ON+P,C7,1,1571,saved,202,1,,84.7,0,0,,,
+IC1,gpt-oss-20b,OFF,C1,1,1381,saved,20,1,,0,0,0,,,
+IC1,gpt-oss-20b,OFF,C2,1,1369,saved,15,1,,0,0,0,,,
+IC1,gpt-oss-20b,OFF,C3,1,1379,saved,23,1,,0,0,0,,,
+IC1,gpt-oss-20b,OFF,C4,1,1370,saved,19,1,,0,0,0,,,
+IC1,gpt-oss-20b,OFF,C5,1,1374,saved,6,1,,67,0,0,,,
+IC1,gpt-oss-20b,OFF,C6,1,1372,saved,25,1,,0,0,0,,,
+IC1,gpt-oss-20b,OFF,C7,1,1371,saved,11,1,,30,0,0,,,
+IC1,gpt-oss-20b,ON,C1,1,1637,saved,31,1,,30.6,1,0,,,
+IC1,gpt-oss-20b,ON,C2,1,1646,saved,28,1,,59.7,1,0,,,
+IC1,gpt-oss-20b,ON,C3,1,1647,saved,51,1,,34.5,1,0,,,
+IC1,gpt-oss-20b,ON,C4,1,1635,saved,32,1,,55.1,1,0,,,
+IC1,gpt-oss-20b,ON,C5,1,1634,saved,9,1,,74.3,0,0,,,
+IC1,gpt-oss-20b,ON,C6,1,1636,saved,50,1,,40.4,1,0,,,
+IC1,gpt-oss-20b,ON,C7,1,1648,saved,135,1,,89.6,0,0,,,
+IC1,llama3.1:8b,OFF,C1,1,1384,saved,13,1,,10,1,0,,,
+IC1,llama3.1:8b,OFF,C2,1,1387,saved,10,1,,35,1,0,,,
+IC1,llama3.1:8b,OFF,C3,1,1393,saved,58,1,,0,0,0,,,
+IC1,llama3.1:8b,OFF,C4,1,1395,saved,7,1,,54,1,0,,,
+IC1,llama3.1:8b,OFF,C5,1,1385,saved,12,1,,36,0,0,,,
+IC1,llama3.1:8b,OFF,C6,1,1392,saved,30,1,,0,1,0,,,
+IC1,llama3.1:8b,OFF,C7,1,,failed (timed out),0,0,,,,,,,
+IC1,llama3.1:8b,ON,C1,1,1643,saved,32,1,,37.2,1,0,,,
+IC1,llama3.1:8b,ON,C2,1,1642,saved,340,1,,50.3,1,0,,,
+IC1,llama3.1:8b,ON,C3,1,1644,saved,109,1,,33.6,1,0,,,
+IC1,llama3.1:8b,ON,C4,1,1640,saved,51,1,,37.3,0,0,,,
+IC1,llama3.1:8b,ON,C5,1,1639,saved,12,1,,85.8,0,0,,,
+IC1,llama3.1:8b,ON,C6,1,1645,saved,78,1,,34.1,0,0,,,
+IC1,llama3.1:8b,ON,C7,1,1641,"saved, incomplete (output limit)",115,1,,,0,1,,,
+IC1,qwen3.6-35b-a3b,OFF,C1,1,1367,saved,21,1,,0,0,0,,,
+IC1,qwen3.6-35b-a3b,OFF,C2,1,1363,saved,16,1,,0,0,0,,,
+IC1,qwen3.6-35b-a3b,OFF,C3,1,1362,saved,28,1,,0,0,0,,,
+IC1,qwen3.6-35b-a3b,OFF,C4,1,1361,saved,27,1,,0,0,0,,,
+IC1,qwen3.6-35b-a3b,OFF,C5,1,1355,saved,7,1,,46,0,0,,,
+IC1,qwen3.6-35b-a3b,OFF,C6,1,1358,saved,22,1,,0,0,0,,,
+IC1,qwen3.6-35b-a3b,OFF,C7,1,1368,saved,9,1,,45,0,0,,,
+IC1,qwen3.6-35b-a3b,ON,C1,1,1629,saved,58,1,,28.1,1,0,,,
+IC1,qwen3.6-35b-a3b,ON,C2,1,1633,saved,17,1,,68.6,0,0,,,
+IC1,qwen3.6-35b-a3b,ON,C3,1,1632,saved,81,1,,35.1,1,0,,,
+IC1,qwen3.6-35b-a3b,ON,C4,1,1631,saved,62,1,,50.8,1,0,,,
+IC1,qwen3.6-35b-a3b,ON,C5,1,1630,saved,9,1,,77.2,0,0,,,
+IC1,qwen3.6-35b-a3b,ON,C6,1,1627,saved,71,1,,51,1,0,,,
+IC1,qwen3.6-35b-a3b,ON,C7,1,1628,saved,118,1,,90,0,0,,,
+IC2,Claude Haiku 5.5,OFF,C1,1,2215,saved,41,1,,0,0,0,4,24873,43.9
+IC2,Claude Haiku 5.5,OFF,C2,1,2213,saved,29,1,,0,0,0,2,13476,45.9
+IC2,Claude Haiku 5.5,OFF,C3,1,2222,saved,47,1,,0,0,0,4,24037,43.2
+IC2,Claude Haiku 5.5,OFF,C4,1,2227,saved,32,1,,0,0,0,4,22187,48.3
+IC2,Claude Haiku 5.5,OFF,C5,1,2232,saved,12,1,,24,0,0,1,7727,45.2
+IC2,Claude Haiku 5.5,OFF,C6,1,2225,saved,41,1,,0,0,0,4,22347,45.9
+IC2,Claude Haiku 5.5,OFF,C7,1,2216,saved,0,0,every section at tier 0,80,1,1,1,16384,78.2
+IC2,Claude Haiku 5.5,ON,C1,1,2229,saved,80,1,,27,0,0,37,80102,68.5
+IC2,Claude Haiku 5.5,ON,C2,1,2219,saved,41,1,,58.1,0,0,7,30496,103.8
+IC2,Claude Haiku 5.5,ON,C3,1,2214,saved,112,1,,37.1,0,0,63,115289,73.7
+IC2,Claude Haiku 5.5,ON,C4,1,2224,saved,77,1,,51.5,0,0,50,90757,82.5
+IC2,Claude Haiku 5.5,ON,C5,1,2223,saved,18,1,,76.9,0,0,4,18361,88.0
+IC2,Claude Haiku 5.5,ON,C6,1,2221,saved,93,1,,40.8,1,0,51,104330,81.2
+IC2,Claude Haiku 5.5,ON,C7,1,2220,saved,236,1,,85.8,0,0,53,263280,128.5
+IC2,Claude Haiku 5.5,ON+P,C1,1,2228,saved,78,1,,28.5,0,0,38,86624,74.1
+IC2,Claude Haiku 5.5,ON+P,C2,1,2226,saved,35,1,,63,0,0,7,27877,93.8
+IC2,Claude Haiku 5.5,ON+P,C3,1,2217,saved,137,1,,31.4,0,0,60,128075,79.5
+IC2,Claude Haiku 5.5,ON+P,C4,1,2230,saved,81,1,,52.5,0,0,49,92497,82.8
+IC2,Claude Haiku 5.5,ON+P,C5,1,2218,saved,16,1,,73.3,0,0,4,14578,72.6
+IC2,Claude Haiku 5.5,ON+P,C6,1,2212,saved,95,1,,46.6,0,0,50,100800,105.8
+IC2,Claude Haiku 5.5,ON+P,C7,1,2231,saved,221,1,,86.9,0,0,55,245705,119.2
+IC2,gpt-oss-20b,OFF,C1,1,1796,saved,16,1,,0,0,0,4,9696,152.2
+IC2,gpt-oss-20b,OFF,C2,1,1786,saved,15,1,,7,0,0,2,4258,70.7
+IC2,gpt-oss-20b,OFF,C3,1,1785,saved,24,1,,0,0,0,4,8729,132.9
+IC2,gpt-oss-20b,OFF,C4,1,1793,saved,19,1,,0,0,0,4,6536,105.7
+IC2,gpt-oss-20b,OFF,C5,1,1789,saved,5,1,,69,0,0,1,3177,59.5
+IC2,gpt-oss-20b,OFF,C6,1,,failed (report could not be built),0,0,,,,,,,
+IC2,gpt-oss-20b,OFF,C7,1,1788,saved,12,1,,27,0,0,1,2731,178.2
+IC2,gpt-oss-20b,ON,C1,1,1808,saved,39,1,,38.4,1,0,35,63792,850.3
+IC2,gpt-oss-20b,ON,C2,1,1806,saved,26,1,,57.2,0,0,7,19706,285.6
+IC2,gpt-oss-20b,ON,C3,1,1809,saved,50,1,,45,1,0,53,65953,901.9
+IC2,gpt-oss-20b,ON,C4,1,1803,saved,35,1,,49,1,0,46,111622,2686.3
+IC2,gpt-oss-20b,ON,C5,1,1804,saved,10,1,,84.4,0,0,4,20525,331.9
+IC2,gpt-oss-20b,ON,C6,1,1807,saved,62,1,,39.4,1,0,48,67145,914.2
+IC2,gpt-oss-20b,ON,C7,1,1805,saved,146,1,,89.7,0,0,53,301108,5444.3
+IC2,llama3.1:8b,OFF,C1,1,1819,saved,13,1,,10,1,0,4,2052,65.0
+IC2,llama3.1:8b,OFF,C2,1,1814,saved,10,1,,35,1,0,2,1230,45.7
+IC2,llama3.1:8b,OFF,C3,1,1815,saved,56,1,,0,0,0,4,4581,125.9
+IC2,llama3.1:8b,OFF,C4,1,1799,saved,7,1,,54,1,0,4,2290,69.1
+IC2,llama3.1:8b,OFF,C5,1,1820,saved,12,1,,36,0,0,1,987,39.6
+IC2,llama3.1:8b,OFF,C6,1,1813,saved,30,1,,0,1,0,4,3086,86.5
+IC2,llama3.1:8b,OFF,C7,1,,failed (timed out),0,0,,,,,,,
+IC2,llama3.1:8b,ON,C1,1,2157,saved,33,1,,53.1,1,0,40,10136,307.3
+IC2,llama3.1:8b,ON,C2,1,2162,saved,175,1,,88.6,1,0,17,24071,655.3
+IC2,llama3.1:8b,ON,C3,1,2161,saved,96,1,,42.5,1,0,62,18270,531.7
+IC2,llama3.1:8b,ON,C4,1,2156,saved,49,1,,56.4,1,0,52,11701,366.6
+IC2,llama3.1:8b,ON,C5,1,2158,saved,10,0,no finding and a score of 100,100,0,0,5,2777,80.5
+IC2,llama3.1:8b,ON,C6,1,2160,saved,96,1,,48.5,1,0,57,17482,509.8
+IC2,llama3.1:8b,ON,C7,1,2159,"saved, incomplete (output limit)",200,1,,,1,1,66,101878,3105.4
+IC2,qwen3.6-35b-a3b,OFF,C1,1,1828,saved,21,1,,0,0,0,4,3534,49.2
+IC2,qwen3.6-35b-a3b,OFF,C2,1,1825,saved,16,1,,0,0,0,2,2121,42.2
+IC2,qwen3.6-35b-a3b,OFF,C3,1,1822,saved,27,1,,0,0,0,4,4005,55.7
+IC2,qwen3.6-35b-a3b,OFF,C4,1,1830,saved,26,1,,0,0,0,4,4167,56.0
+IC2,qwen3.6-35b-a3b,OFF,C5,1,1823,saved,7,1,,46,0,0,1,1517,33.3
+IC2,qwen3.6-35b-a3b,OFF,C6,1,1826,saved,20,1,,0,0,0,4,3121,51.8
+IC2,qwen3.6-35b-a3b,OFF,C7,1,1827,saved,9,1,,45,0,0,1,1514,169.5
+IC2,qwen3.6-35b-a3b,ON,C1,1,2166,saved,49,1,,34.4,1,0,30,19709,207.6
+IC2,qwen3.6-35b-a3b,ON,C2,1,2169,saved,16,1,,69.6,0,0,6,5109,71.4
+IC2,qwen3.6-35b-a3b,ON,C3,1,2163,saved,79,1,,35.5,1,0,50,27792,311.9
+IC2,qwen3.6-35b-a3b,ON,C4,1,2165,saved,59,1,,54.9,1,0,39,18206,206.5
+IC2,qwen3.6-35b-a3b,ON,C5,1,2168,saved,9,1,,77.2,0,0,3,3222,53.2
+IC2,qwen3.6-35b-a3b,ON,C6,1,2164,saved,71,1,,49.7,1,0,42,22306,249.6
+IC2,qwen3.6-35b-a3b,ON,C7,1,2167,saved,148,1,,90.7,1,0,41,62213,809.3
+isolation check,gpt-oss-20b,ON+I,C1,1,2638,saved,34,1,,,,,,,
+isolation check,gpt-oss-20b,ON+I,C2,1,2644,saved,17,1,,,,,,,
+isolation check,gpt-oss-20b,ON+I,C3,1,2642,saved,53,1,,,,,,,
+isolation check,gpt-oss-20b,ON+I,C4,1,2643,saved,26,1,,,,,,,
+isolation check,gpt-oss-20b,ON+I,C5,1,2640,saved,12,1,,,,,,,
+isolation check,gpt-oss-20b,ON+I,C6,1,2641,saved,67,1,,,,,,,
+isolation check,gpt-oss-20b,ON+I,C7,1,2639,saved,121,1,,,,,,,
+isolation check,llama3.1:8b,ON+I,C1,1,2634,saved,43,1,,,,,,,
+isolation check,llama3.1:8b,ON+I,C2,1,2636,saved,169,1,,,,,,,
+isolation check,llama3.1:8b,ON+I,C3,1,2635,saved,95,1,,,,,,,
+isolation check,llama3.1:8b,ON+I,C4,1,2633,saved,57,1,,,,,,,
+isolation check,llama3.1:8b,ON+I,C5,1,2632,saved,10,0,no finding and a score of 100,,,,,,
+isolation check,llama3.1:8b,ON+I,C6,1,2637,saved,72,1,,,,,,,
+isolation check,llama3.1:8b,ON+I,C7,1,2631,"saved, incomplete (output limit)",176,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C1,1,2648,saved,40,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C2,1,2650,saved,14,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C3,1,2646,saved,89,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C4,1,2647,saved,54,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C5,1,2645,saved,9,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C6,1,2651,saved,70,1,,,,,,,
+isolation check,qwen3.6-35b-a3b,ON+I,C7,1,2649,saved,123,1,,,,,,,

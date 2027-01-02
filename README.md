@@ -12,8 +12,8 @@ doi:10.1016/j.comnet.2026.112922).
 | `census/final-census.csv` | The 250 census defects: configuration, lines, type, severity and how each was settled | Section 3.2, Table 3 |
 | `census/adjudication-items.csv`, `adjudication-outcomes.csv` | The 102 differences between the two annotators and how each was resolved | Section 3.2 |
 | `census/completeness-links.csv` | The engineer's 103 problems and the 12 seeded weaknesses, each linked to census defects by both annotators | Section 3.2 |
-| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included; for IC2, also its model calls, output tokens and model time | Sections 3.4, 3.6, 4.4, 4.9 |
-| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it; for IC2, also which step added or removed it | Sections 3.4 to 3.6, 4.3 to 4.9, Table 12 |
+| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included; where a reported figure uses them, also its compliance score, stop at the output limit, output tokens and model time | Sections 3.4, 3.6, 4.3, 4.4, 4.6, 4.7, 4.9 |
+| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it; for the improvement campaigns, also which step removed it | Sections 3.4 to 3.6, 4.3 to 4.9, Table 12 |
 | `verdicts/census-matching-*.csv` | Each finding matched to census defects by the two annotators, and the engineer's category for a finding matched to none | Sections 3.5, 4.3 to 4.9 |
 | `verdicts/control-mapping-*.csv` | The NIST SP 800-53 mapping verdicts: the 241 re-judged findings, the comparison arms, and the 300 new findings | Section 4.1 |
 | `verdicts/stig-*.csv` | The STIG rule chosen by ST0, ST1 and ST2 for each census defect and finding, and the annotators' verdicts | Section 4.2 |
@@ -32,23 +32,31 @@ doi:10.1016/j.comnet.2026.112922).
 - **Findings.** A finding is identified by `finding_id` (its audit and number; `TOOL-` and the check for the rule-based tool) or, in the mapping files, by
   `finding_sha` (a hash of its text). The records give the lines a finding cites and its check results, not its text.
 - **Audits.** `run` numbers the repeat audits of RQ3. A failed audit has no `audit_id` and no findings.
-  `included` applies the inclusion rule of Section 3.4. For IC2, `model_calls` and `output_tokens` count every call of
-  the audit, and `model_seconds` is the time NSCAT waited for the model.
-- **Steps of the improved pipeline (IC2, ON and ON+P).** `origin` says whether a finding came from the model's first
+  `included` applies the inclusion rule of Section 3.4. `score` is NSCAT's compliance score (first campaign,
+  IC1 and IC2; blank where an incomplete audit has none). `unreadable_section` is 1 if any section was at extraction
+  tier 0, and `stopped_at_limit` is 1 if any section or correlation call stopped at the output limit. `model_calls` and
+  `output_tokens` count every call of the audit, and `model_seconds` is the time NSCAT waited for the model (first
+  campaign, C7 check and IC2).
+- **Steps of the improved pipeline (ON and ON+P).** `evidence_status` and `fact_status` are the results of the two
+  checks, and `s3_filter_would_remove` is 1 if the first campaign's S3 filter would have removed the finding. In IC2,
+  `origin` says whether a finding came from the model's first
   answer or from *second look*; it was not recorded for findings that a later step withdrew. `removed_by` names the
-  filter that removed a finding. Table 12 undoes one step at a time: it drops the kept findings of *second look*, or puts
+  filter that removed a finding. Claude Haiku 4.5's audits in IC1 stored only the number of findings its finding check
+  withdrew, so those findings are not listed. Table 12 undoes one step at a time: it drops the kept findings of *second look*, or puts
   back the findings one filter removed.
 - **Census matching.** `census1_links` and `census2_links` list the census defects each annotator linked, separated
   by semicolons; `census2_links` is filled for the second annotator's stratified sample (`in_sample`). `engineer` is
   the engineer's category for a finding linked to no defect: addition, false positive or non-specific.
-  `census-matching-s3-removed.csv` holds the second judging of the 246 findings that the S3 filter removed.
+  `census-matching-s3-removed.csv` holds the 246 findings that the S3 filter removed, 240 in the first campaign and 6
+  in the C7 check, which both annotators judged.
 - **STIG mapping.** ST2 is `stig-st1-*` for C1, C2, C4, C5 and C7 and `stig-st2-c3-c6-*` for C3 and C6, where the
   four added requirements guides apply. Verdict files hold the items each mapping needed judged.
 
 ## Recomputing the figures
 
-Each figure can be recomputed from these files with the methods of Section 3 of the paper: precision, recall and F1
-counted per audit and summed, cluster bootstraps with 2,000 resamples (a fixed seed), and the tests named there.
+The census-based, score, cost and mapping results can be recomputed from these files with the methods of Section 3 of
+the paper: precision, recall and F1 counted per audit and summed, cluster bootstraps with 2,000 resamples (a fixed
+seed), and the tests named there.
 
 ## Not included
 
@@ -60,6 +68,10 @@ counted per audit and summed, cluster bootstraps with 2,000 resamples (a fixed s
   guard and isolation on the injection copies, and the prompt leak scans** (599 of the paper's 955 audits), whose results
   the paper reports in Sections 4.8 and 4.7. The 356 audits in `audits/audits.csv` are those behind the census-based
   figures.
+- **Records behind a few other figures**: the seeded-weakness detection by text mention (Sections 4.4 and 4.5), the NIST
+  controls compared between masked and unmasked audits and the masking time (Section 4.7), and the reasoning tokens of
+  single audits (Section 4.9). The mapping results on the earlier study's 300 findings also need that study's verdicts,
+  which accompany it.
 - **The analysis plan and its amendments** (listed in Table 6 of the paper), the run orders and the analysis scripts.
 - **The tuning configurations and tuning runs**, which chose settings and are not results.
 
@@ -73,6 +85,9 @@ Data availability statement sets out.
 - **v1.2**: adds the prompt line that free-text isolation sends, and corrects the paper sections named above.
 - **v1.3**: adds, for IC2, the step that added or removed each finding and the calls, output tokens and model time of
   each audit, and corrects the paper's title and one table number above.
+- **v1.4**: adds each audit's compliance score, unreadable-section and output-limit flags, the output tokens and model
+  time of the first campaign and the C7 check, and the check results and removing filter of the improvement campaigns'
+  findings; states which figures need records not included.
 
 ## Licence
 
