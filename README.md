@@ -1,8 +1,9 @@
 # NSCAT Paper 2: replication data
 
 Data behind the figures of "Improving LLM Firewall Configuration Audits: Control Re-Ranking, STIG Mapping, Audit
-Pipeline and Privacy, Measured Against an Expert Defect Census" (submitted to *Computer Networks*). It follows NSCAT's
-earlier study in the same journal (Computer Networks 292 (2027) 112922, doi:10.1016/j.comnet.2026.112922).
+Pipeline, Privacy and Free-Text Isolation, Measured Against an Expert Defect Census" (submitted to *Computer
+Networks*). It follows NSCAT's earlier study in the same journal (Computer Networks 292 (2027) 112922,
+doi:10.1016/j.comnet.2026.112922).
 
 ## Contents
 
@@ -11,8 +12,8 @@ earlier study in the same journal (Computer Networks 292 (2027) 112922, doi:10.1
 | `census/final-census.csv` | The 250 census defects: configuration, lines, type, severity and how each was settled | Section 3.2, Table 3 |
 | `census/adjudication-items.csv`, `adjudication-outcomes.csv` | The 102 differences between the two annotators and how each was resolved | Section 3.2 |
 | `census/completeness-links.csv` | The engineer's 103 problems and the 12 seeded weaknesses, each linked to census defects by both annotators | Section 3.2 |
-| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included | Sections 3.4, 3.6, 4.9 |
-| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it | Sections 3.4 to 3.6, 4.3 to 4.9 |
+| `audits/audits.csv` | Every audit of the first campaign (175), the C7 output-limit check (13), IC1 (84), IC2 (63) and the isolation check (21): model, arm, configuration, status, number of findings and whether it was included; for IC2, also its model calls, output tokens and model time | Sections 3.4, 3.6, 4.4, 4.9 |
+| `findings/*.csv` | The findings of those audits and of the rule-based tool: cited lines, how each was located, check results and whether an arm's filter removed it; for IC2, also which step added or removed it | Sections 3.4 to 3.6, 4.3 to 4.9, Table 12 |
 | `verdicts/census-matching-*.csv` | Each finding matched to census defects by the two annotators, and the engineer's category for a finding matched to none | Sections 3.5, 4.3 to 4.9 |
 | `verdicts/control-mapping-*.csv` | The NIST SP 800-53 mapping verdicts: the 241 re-judged findings, the comparison arms, and the 300 new findings | Section 4.1 |
 | `verdicts/stig-*.csv` | The STIG rule chosen by ST0, ST1 and ST2 for each census defect and finding, and the annotators' verdicts | Section 4.2 |
@@ -31,7 +32,12 @@ earlier study in the same journal (Computer Networks 292 (2027) 112922, doi:10.1
 - **Findings.** A finding is identified by `finding_id` (its audit and number; `TOOL-` and the check for the rule-based tool) or, in the mapping files, by
   `finding_sha` (a hash of its text). The records give the lines a finding cites and its check results, not its text.
 - **Audits.** `run` numbers the repeat audits of RQ3. A failed audit has no `audit_id` and no findings.
-  `included` applies the inclusion rule of Section 3.4.
+  `included` applies the inclusion rule of Section 3.4. For IC2, `model_calls` and `output_tokens` count every call of
+  the audit, and `model_seconds` is the time NSCAT waited for the model.
+- **Steps of the improved pipeline (IC2, ON and ON+P).** `origin` says whether a finding came from the model's first
+  answer or from *second look*; it was not recorded for findings that a later step withdrew. `removed_by` names the
+  filter that removed a finding. Table 12 undoes one step at a time: it drops the kept findings of *second look*, or puts
+  back the findings one filter removed.
 - **Census matching.** `census1_links` and `census2_links` list the census defects each annotator linked, separated
   by semicolons; `census2_links` is filled for the second annotator's stratified sample (`in_sample`). `engineer` is
   the engineer's category for a finding linked to no defect: addition, false positive or non-specific.
@@ -54,7 +60,7 @@ counted per audit and summed, cluster bootstraps with 2,000 resamples (a fixed s
   guard and isolation on the injection copies, and the prompt leak scans** (599 of the paper's 955 audits), whose results
   the paper reports in Sections 4.8 and 4.7. The 356 audits in `audits/audits.csv` are those behind the census-based
   figures.
-- **The analysis plan and its amendments** (listed in Table 7 of the paper), the run orders and the analysis scripts.
+- **The analysis plan and its amendments** (listed in Table 6 of the paper), the run orders and the analysis scripts.
 - **The tuning configurations and tuning runs**, which chose settings and are not results.
 
 These are available from the corresponding author on reasonable request for academic verification, as the paper's
@@ -65,6 +71,8 @@ Data availability statement sets out.
 - **v1.0**: first release.
 - **v1.1**: adds the isolation check, 21 audits of C1 to C7 in ON+I with their findings and census matching.
 - **v1.2**: adds the prompt line that free-text isolation sends, and corrects the paper sections named above.
+- **v1.3**: adds, for IC2, the step that added or removed each finding and the calls, output tokens and model time of
+  each audit, and corrects the paper's title and one table number above.
 
 ## Licence
 
