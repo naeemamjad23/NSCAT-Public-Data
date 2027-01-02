@@ -34,9 +34,9 @@ doi:10.1016/j.comnet.2026.112922).
 - **Audits.** `run` numbers the repeat audits of RQ3. A failed audit has no `audit_id` and no findings.
   `included` applies the inclusion rule of Section 3.4. `score` is NSCAT's compliance score (first campaign,
   IC1 and IC2; blank where an incomplete audit has none). `unreadable_section` is 1 if any section was at extraction
-  tier 0, and `stopped_at_limit` is 1 if any section or correlation call stopped at the output limit. `model_calls` and
-  `output_tokens` count every call of the audit, and `model_seconds` is the time NSCAT waited for the model (first
-  campaign, C7 check and IC2).
+  tier 0, and `stopped_at_limit` is 1 if the answer for any section stopped at the output limit. `model_calls` and
+  `output_tokens` count every call made for a section; the correlation call that closes each audit is not in them.
+  `model_seconds` is the time NSCAT waited for the model, that call included (first campaign, C7 check and IC2).
 - **Steps of the improved pipeline (ON and ON+P).** `evidence_status` and `fact_status` are the results of the two
   checks, and `s3_filter_would_remove` is 1 if the first campaign's S3 filter would have removed the finding. In IC2,
   `origin` says whether a finding came from the model's first
@@ -88,6 +88,7 @@ Data availability statement sets out.
 - **v1.4**: adds each audit's compliance score, unreadable-section and output-limit flags, the output tokens and model
   time of the first campaign and the C7 check, and the check results and removing filter of the improvement campaigns'
   findings; states which figures need records not included.
+- **v1.5**: corrects the description of the call counts and of the output-limit flag above; no data file changed.
 
 ## Licence
 
